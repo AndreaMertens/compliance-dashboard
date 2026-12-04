@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Schedule Publication",
-    "subtitle": "Window: Dec 3 \u2192 Dec 24, 2026",
-    "summary_line": "6 action needed \u00b7 4 heads up",
-    "last_refreshed_display": "Data through Thu Dec 3, 7:05 AM",
+    "subtitle": "Window: Dec 4 \u2192 Dec 25, 2026",
+    "summary_line": "6 action needed \u00b7 9 heads up",
+    "last_refreshed_display": "Data through Fri Dec 4, 7:05 AM",
     "back_label": "Dashboard",
     "back_url": "index.html"
   },
@@ -16,8 +16,22 @@
         {
           "shop": "Denver - 2800 E 2nd Ave",
           "manager": "",
-          "draft_count": 18,
-          "gap_days": 4,
+          "draft_count": 24,
+          "gap_days": 5,
+          "lookahead_days": 14
+        },
+        {
+          "shop": "214 Orlando",
+          "manager": "",
+          "draft_count": 14,
+          "gap_days": 5,
+          "lookahead_days": 14
+        },
+        {
+          "shop": "785 Naples",
+          "manager": "",
+          "draft_count": 10,
+          "gap_days": 5,
           "lookahead_days": 14
         },
         {
@@ -28,31 +42,17 @@
           "lookahead_days": 21
         },
         {
-          "shop": "Indianapolis - 8702 Keystone Crossing",
-          "manager": "",
-          "draft_count": 12,
-          "gap_days": 4,
-          "lookahead_days": 14
-        },
-        {
-          "shop": "214 Orlando",
-          "manager": "",
-          "draft_count": 11,
-          "gap_days": 4,
-          "lookahead_days": 14
-        },
-        {
-          "shop": "785 Naples",
-          "manager": "",
-          "draft_count": 8,
-          "gap_days": 4,
-          "lookahead_days": 14
-        },
-        {
           "shop": "1805 Boulder",
           "manager": "",
           "draft_count": 34,
           "gap_days": 2,
+          "lookahead_days": 14
+        },
+        {
+          "shop": "144 Naperville",
+          "manager": "",
+          "draft_count": 9,
+          "gap_days": 1,
           "lookahead_days": 14
         }
       ]
@@ -65,7 +65,14 @@
         {
           "shop": "1000 Pittsburgh",
           "manager": "",
-          "draft_count": 8,
+          "draft_count": 9,
+          "gap_days": 0,
+          "lookahead_days": 14
+        },
+        {
+          "shop": "103 Greenville",
+          "manager": "",
+          "draft_count": 4,
           "gap_days": 0,
           "lookahead_days": 14
         },
@@ -87,6 +94,34 @@
           "shop": "Birmingham - 141 W Maple",
           "manager": "",
           "draft_count": 2,
+          "gap_days": 0,
+          "lookahead_days": 14
+        },
+        {
+          "shop": "Salt Lake City - 50 E Main St. N",
+          "manager": "",
+          "draft_count": 2,
+          "gap_days": 0,
+          "lookahead_days": 14
+        },
+        {
+          "shop": "Dedham",
+          "manager": "",
+          "draft_count": 1,
+          "gap_days": 0,
+          "lookahead_days": 14
+        },
+        {
+          "shop": "Miami - Brickell",
+          "manager": "",
+          "draft_count": 1,
+          "gap_days": 0,
+          "lookahead_days": 14
+        },
+        {
+          "shop": "Scottsdale - Scottsdale Quarte",
+          "manager": "",
+          "draft_count": 1,
           "gap_days": 0,
           "lookahead_days": 14
         }
