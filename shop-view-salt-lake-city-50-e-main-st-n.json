@@ -2,10 +2,10 @@
   "meta": {
     "title": "Salt Lake City - 50 E Main St. N",
     "subtitle": "Manager view",
-    "summary_line": "5 flags this week",
+    "summary_line": "9 flags this week",
     "back_label": "Dashboard",
     "back_url": "index.html",
-    "total_flags": 5
+    "total_flags": 9
   },
   "tiles": [
     {
@@ -21,21 +21,42 @@
       ],
       "rows": [
         [
-          "2026-11-19",
-          "Naomi Gilmore",
-          "11:00 AM",
-          "11:17 AM",
-          "17"
+          "2026-12-01",
+          "Val Simanca Delgado",
+          "4:00 PM",
+          "5:02 PM",
+          "62"
         ],
         [
-          "2026-11-20",
+          "2026-12-04",
+          "Charlie Shaffer",
+          "10:00 AM",
+          "10:16 AM",
+          "16"
+        ],
+        [
+          "2026-12-05",
           "Naomi Gilmore",
           "2:00 PM",
-          "4:32 PM",
-          "152"
+          "2:39 PM",
+          "39"
+        ],
+        [
+          "2026-12-05",
+          "Charlie Shaffer",
+          "2:00 PM",
+          "2:16 PM",
+          "16"
+        ],
+        [
+          "2026-12-05",
+          "Val Simanca Delgado",
+          "10:00 AM",
+          "10:11 AM",
+          "11"
         ]
       ],
-      "count": 2
+      "count": 5
     },
     {
       "id": "long-shifts",
@@ -52,25 +73,43 @@
       ],
       "rows": [
         [
-          "Cameron Randall",
-          "Mon Nov 23",
-          "10:03 AM",
-          "9:14 PM",
-          "11.18",
-          "43.78 (OT)",
-          "OT \u00b7 Over 11"
+          "Ivan Rhodes",
+          "Fri Nov 27",
+          "9:58 AM",
+          "8:45 PM",
+          "10.78",
+          "76.89 (OT)",
+          "OT"
         ],
         [
-          "Cameron Randall",
-          "Mon Nov 16",
-          "10:22 AM",
-          "9:05 PM",
-          "10.72",
-          "43.78 (OT)",
+          "Ivan Rhodes",
+          "Sat Nov 28",
+          "9:48 AM",
+          "8:28 PM",
+          "10.67",
+          "76.89 (OT)",
+          "OT"
+        ],
+        [
+          "William Green",
+          "Wed Dec 2",
+          "10:32 AM",
+          "9:00 PM",
+          "10.47",
+          "78.27 (OT)",
+          "OT"
+        ],
+        [
+          "William Green",
+          "Mon Nov 30",
+          "10:37 AM",
+          "9:04 PM",
+          "10.45",
+          "78.27 (OT)",
           "OT"
         ]
       ],
-      "count": 2
+      "count": 4
     },
     {
       "id": "short-shifts",
@@ -97,16 +136,8 @@
         "Total",
         "Overage"
       ],
-      "rows": [
-        [
-          "Jeffrey Rollins",
-          "33.54",
-          "7.50",
-          "41.04",
-          "+1.04"
-        ]
-      ],
-      "count": 1
+      "rows": [],
+      "count": 0
     },
     {
       "id": "unapproved-timecards",

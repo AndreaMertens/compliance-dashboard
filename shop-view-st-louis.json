@@ -2,10 +2,10 @@
   "meta": {
     "title": "St. Louis",
     "subtitle": "Manager view",
-    "summary_line": "No issues this week",
+    "summary_line": "6 flags this week",
     "back_label": "Dashboard",
     "back_url": "index.html",
-    "total_flags": 0
+    "total_flags": 6
   },
   "tiles": [
     {
@@ -19,8 +19,16 @@
         "Actual",
         "Min Late"
       ],
-      "rows": [],
-      "count": 0
+      "rows": [
+        [
+          "2026-12-04",
+          "Jhaidyn Brown",
+          "8:45 AM",
+          "8:58 AM",
+          "13"
+        ]
+      ],
+      "count": 1
     },
     {
       "id": "long-shifts",
@@ -35,8 +43,54 @@
         "Weekly",
         "Triggered"
       ],
-      "rows": [],
-      "count": 0
+      "rows": [
+        [
+          "Kealoha Hooper",
+          "Sun Nov 29",
+          "9:47 AM",
+          "5:00 AM",
+          "19.22",
+          "93.14 (OT)",
+          "OT \u00b7 Over 11"
+        ],
+        [
+          "Kweshaan Thomas",
+          "Fri Nov 27",
+          "6:40 AM",
+          "8:02 PM",
+          "13.37",
+          "73.77 (OT)",
+          "OT \u00b7 Over 11"
+        ],
+        [
+          "Jhaidyn Brown",
+          "Fri Nov 27",
+          "6:33 AM",
+          "6:23 PM",
+          "11.83",
+          "125.19 (OT)",
+          "OT \u00b7 Over 11"
+        ],
+        [
+          "Jhaidyn Brown",
+          "Sat Dec 5",
+          "8:38 AM",
+          "7:01 PM",
+          "10.38",
+          "125.19 (OT)",
+          "OT"
+        ],
+        [
+          "Dante Barnes",
+          "Sat Dec 5",
+          "8:59 AM",
+          "7:01 PM",
+          "10.03",
+          "101.97 (OT)",
+          "OT"
+        ]
+      ],
+      "count": 5
     },
     {
       "id": "short-shifts",

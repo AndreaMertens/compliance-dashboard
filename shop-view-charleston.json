@@ -2,10 +2,10 @@
   "meta": {
     "title": "Charleston",
     "subtitle": "Manager view",
-    "summary_line": "1 flag this week",
+    "summary_line": "4 flags this week",
     "back_label": "Dashboard",
     "back_url": "index.html",
-    "total_flags": 1
+    "total_flags": 4
   },
   "tiles": [
     {
@@ -21,14 +21,21 @@
       ],
       "rows": [
         [
-          "2026-11-21",
-          "Lucas Samschick",
-          "10:00 AM",
-          "10:18 AM",
-          "18"
+          "2026-12-01",
+          "Eric",
+          "7:45 AM",
+          "8:12 AM",
+          "27"
+        ],
+        [
+          "2026-12-01",
+          "Eric",
+          "7:45 AM",
+          "8:12 AM",
+          "27"
         ]
       ],
-      "count": 1
+      "count": 2
     },
     {
       "id": "long-shifts",
@@ -71,8 +78,23 @@
         "Total",
         "Overage"
       ],
-      "rows": [],
-      "count": 0
+      "rows": [
+        [
+          "Eric",
+          "36.28",
+          "16.00",
+          "52.28",
+          "+12.28"
+        ],
+        [
+          "Madison Tadlock",
+          "40.67",
+          "2.25",
+          "42.92",
+          "+2.92"
+        ]
+      ],
+      "count": 2
     },
     {
       "id": "unapproved-timecards",

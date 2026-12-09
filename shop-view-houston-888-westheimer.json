@@ -2,10 +2,10 @@
   "meta": {
     "title": "Houston - 888 Westheimer",
     "subtitle": "Manager view",
-    "summary_line": "1 flag this week",
+    "summary_line": "3 flags this week",
     "back_label": "Dashboard",
     "back_url": "index.html",
-    "total_flags": 1
+    "total_flags": 3
   },
   "tiles": [
     {
@@ -21,14 +21,21 @@
       ],
       "rows": [
         [
-          "2026-11-20",
+          "2026-12-02",
           "Elliot Gallon",
+          "9:00 AM",
+          "10:01 AM",
+          "61"
+        ],
+        [
+          "2026-12-04",
+          "Aunhale Tastad",
           "10:00 AM",
-          "10:32 AM",
-          "32"
+          "10:46 AM",
+          "46"
         ]
       ],
-      "count": 1
+      "count": 2
     },
     {
       "id": "long-shifts",
@@ -71,8 +78,16 @@
         "Total",
         "Overage"
       ],
-      "rows": [],
-      "count": 0
+      "rows": [
+        [
+          "Andrew Reed",
+          "34.57",
+          "8.00",
+          "42.57",
+          "+2.57"
+        ]
+      ],
+      "count": 1
     },
     {
       "id": "unapproved-timecards",

@@ -21,42 +21,21 @@
       ],
       "rows": [
         [
-          "2026-11-17",
+          "2026-12-03",
           "Christian Van Dam",
-          "9:30 AM",
-          "10:12 AM",
-          "42"
+          "9:00 AM",
+          "9:20 AM",
+          "20"
         ],
         [
-          "2026-11-18",
+          "2026-12-05",
           "Christian Van Dam",
-          "10:00 AM",
-          "11:00 AM",
-          "60"
-        ],
-        [
-          "2026-11-19",
-          "Christian Van Dam",
-          "10:00 AM",
-          "10:25 AM",
-          "25"
-        ],
-        [
-          "2026-11-20",
-          "Christian Van Dam",
-          "10:00 AM",
-          "10:44 AM",
-          "44"
-        ],
-        [
-          "2026-11-22",
-          "Dane Weston",
-          "10:30 AM",
-          "10:42 AM",
-          "12"
+          "8:30 AM",
+          "6:25 PM",
+          "595"
         ]
       ],
-      "count": 5
+      "count": 2
     },
     {
       "id": "long-shifts",
@@ -71,18 +50,8 @@
         "Weekly",
         "Triggered"
       ],
-      "rows": [
-        [
-          "Christian Van Dam",
-          "Mon Nov 16",
-          "7:27 AM",
-          "5:47 PM",
-          "10.33",
-          "89.24 (OT)",
-          "OT"
-        ]
-      ],
-      "count": 1
+      "rows": [],
+      "count": 0
     },
     {
       "id": "short-shifts",
@@ -121,8 +90,29 @@
         "Date",
         "Hours"
       ],
-      "rows": [],
-      "count": 0
+      "rows": [
+        [
+          "Christian Van Dam",
+          "Sat Dec 5",
+          "0.03"
+        ],
+        [
+          "Dane Weston",
+          "Sat Dec 5",
+          "8.77"
+        ],
+        [
+          "Noah Strako",
+          "Sun Dec 6",
+          "7.42"
+        ],
+        [
+          "Dane Weston",
+          "Sun Dec 6",
+          "7.18"
+        ]
+      ],
+      "count": 4
     }
   ]
 }

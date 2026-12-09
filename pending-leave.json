@@ -2,7 +2,7 @@
   "meta": {
     "title": "Pending Leave Approvals",
     "subtitle": "Leave submitted for a past week, not yet approved/denied",
-    "summary_line": "4 pending leave requests across 4 shops",
+    "summary_line": "6 pending leave requests across 5 shops",
     "last_refreshed_display": "Data through Thu Dec 10, 2026",
     "back_label": "Dashboard",
     "back_url": "index.html"
@@ -15,15 +15,47 @@
   ],
   "groups": [
     {
-      "shop": "4000 New Orleans",
+      "shop": "1425 Basecamp",
+      "manager": "",
+      "count": 2,
+      "rows": [
+        [
+          "Justin Wascher",
+          "2026-12-04",
+          "2026-12-04",
+          "Adding pto to pay period "
+        ],
+        [
+          "Justin Wascher",
+          "2026-12-02",
+          "2026-12-02",
+          "Adding pto to pay period "
+        ]
+      ]
+    },
+    {
+      "shop": "17250 Omaha",
       "manager": "",
       "count": 1,
       "rows": [
         [
-          "Isabelle Nixon",
-          "2026-11-20",
-          "2026-11-20",
-          "Sick "
+          "Cody Sonier",
+          "2026-12-05",
+          "2026-12-05",
+          "SEC Championship Game"
+        ]
+      ]
+    },
+    {
+      "shop": "Birmingham - 141 W Maple",
+      "manager": "",
+      "count": 1,
+      "rows": [
+        [
+          "Tom",
+          "2026-12-04",
+          "2026-12-04",
+          "PTO"
         ]
       ]
     },
@@ -50,19 +82,6 @@
           "2026-12-04",
           "2026-12-06",
           "Sport event"
-        ]
-      ]
-    },
-    {
-      "shop": "New York - Flatiron",
-      "manager": "",
-      "count": 1,
-      "rows": [
-        [
-          "Matthew Grecky",
-          "2026-11-07",
-          "2026-11-09",
-          ""
         ]
       ]
     }
