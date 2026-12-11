@@ -360,9 +360,9 @@
     {
       "id": "payroll-unapproved",
       "title": "Unapproved Timecards",
-      "metric": 6,
+      "metric": 2,
       "metric_unit": "shops",
-      "description": "76 timecards still unapproved across the full pay period.",
+      "description": "64 timecards still unapproved across the full pay period.",
       "status": "attention",
       "columns": [
         "Employee",
@@ -750,90 +750,18 @@
           "8.03h"
         ],
         [
-          "Shelly Postyeni",
-          "HQ-Non-Kiosk",
-          "2026-12-10",
-          "9.08h"
-        ],
-        [
-          "Natalie Brown",
-          "HQ-Non-Kiosk",
-          "2026-12-10",
-          "7.70h"
-        ],
-        [
           "Dominic Kowalski",
           "HQ-Non-Kiosk",
           "2026-12-10",
           "7.92h"
-        ],
-        [
-          "Jake Friedland",
-          "Westport - 72 Main St",
-          "2026-12-10",
-          "8.20h"
-        ],
-        [
-          "Matthew Reilly",
-          "Westport - 72 Main St",
-          "2026-12-10",
-          "8.20h"
-        ],
-        [
-          "Christian Somma",
-          "Westport - 72 Main St",
-          "2026-12-10",
-          "8.07h"
-        ],
-        [
-          "Inessa Samusenko",
-          "1151 Roseville",
-          "2026-12-09",
-          "8.02h"
-        ],
-        [
-          "Sasha Jones",
-          "1151 Roseville",
-          "2026-12-10",
-          "8.05h"
-        ],
-        [
-          "Taji-Mikal Mekki",
-          "1151 Roseville",
-          "2026-12-10",
-          "8.13h"
-        ],
-        [
-          "Elbert Wiltz",
-          "Walnut Creek - 147 Broadway",
-          "2026-12-10",
-          "7.72h"
-        ],
-        [
-          "Abraham Boyd",
-          "Walnut Creek - 147 Broadway",
-          "2026-12-10",
-          "7.72h"
-        ],
-        [
-          "Olivia Hubbard",
-          "2900 Minneapolis",
-          "2026-12-10",
-          "8.33h"
-        ],
-        [
-          "Will Mathews",
-          "2900 Minneapolis",
-          "2026-12-10",
-          "8.00h"
         ]
       ]
     },
     {
       "id": "payroll-pending-leave",
       "title": "Pending Leave",
-      "metric": 2,
-      "metric_unit": "requests",
+      "metric": 1,
+      "metric_unit": "request",
       "description": "Leave requests overlapping this pay period not yet approved or denied.",
       "status": "attention",
       "columns": [
@@ -843,12 +771,6 @@
         "Note"
       ],
       "rows": [
-        [
-          "Adrian Santana",
-          "2026-12-10",
-          "2026-12-10",
-          "I\u2019m still feeling sick from the day before. "
-        ],
         [
           "Cody Sonier",
           "2026-12-05",
@@ -1514,9 +1436,9 @@
     {
       "id": "payroll-approved-not-paid",
       "title": "Approved, Not Yet Paid",
-      "metric": 236,
+      "metric": 248,
       "metric_unit": "timecards",
-      "description": "Hourly timecards approved but not yet marked Paid across 22 shop(s). Should reach 0 before payroll closes.",
+      "description": "Hourly timecards approved but not yet marked Paid across 27 shop(s). Should reach 0 before payroll closes.",
       "status": "attention",
       "columns": [
         "Employee",
@@ -1550,6 +1472,24 @@
           "8.02h"
         ],
         [
+          "Inessa Samusenko",
+          "1151 Roseville",
+          "2026-12-09",
+          "8.12h"
+        ],
+        [
+          "Sasha Jones",
+          "1151 Roseville",
+          "2026-12-10",
+          "8.05h"
+        ],
+        [
+          "Taji-Mikal Mekki",
+          "1151 Roseville",
+          "2026-12-10",
+          "8.13h"
+        ],
+        [
           "Amad Karamo",
           "1425 Basecamp",
           "2026-12-10",
@@ -1566,6 +1506,18 @@
           "1425 Basecamp",
           "2026-12-10",
           "7.28h"
+        ],
+        [
+          "Olivia Hubbard",
+          "2900 Minneapolis",
+          "2026-12-10",
+          "8.33h"
+        ],
+        [
+          "Will Mathews",
+          "2900 Minneapolis",
+          "2026-12-10",
+          "8.00h"
         ],
         [
           "Amelia Wagner",
@@ -2486,6 +2438,18 @@
           "8.00h"
         ],
         [
+          "Natalie Brown",
+          "HQ-Non-Kiosk",
+          "2026-12-10",
+          "7.70h"
+        ],
+        [
+          "Shelly Postyeni",
+          "HQ-Non-Kiosk",
+          "2026-12-10",
+          "9.08h"
+        ],
+        [
           "Clayton Brown",
           "Houston - 888 Westheimer",
           "2026-11-25",
@@ -2940,6 +2904,36 @@
           "Tampa - 2223 N Westshore",
           "2026-12-10",
           "9.02h"
+        ],
+        [
+          "Abraham Boyd",
+          "Walnut Creek - 147 Broadway",
+          "2026-12-10",
+          "7.72h"
+        ],
+        [
+          "Elbert Wiltz",
+          "Walnut Creek - 147 Broadway",
+          "2026-12-10",
+          "7.72h"
+        ],
+        [
+          "Christian Somma",
+          "Westport - 72 Main St",
+          "2026-12-10",
+          "8.07h"
+        ],
+        [
+          "Jake Friedland",
+          "Westport - 72 Main St",
+          "2026-12-10",
+          "8.20h"
+        ],
+        [
+          "Matthew Reilly",
+          "Westport - 72 Main St",
+          "2026-12-10",
+          "8.20h"
         ]
       ]
     }
