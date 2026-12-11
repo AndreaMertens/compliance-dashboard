@@ -2,10 +2,10 @@
   "meta": {
     "title": "1425 Basecamp",
     "subtitle": "Manager view",
-    "summary_line": "1 flag this week",
+    "summary_line": "3 flags this week",
     "back_label": "Dashboard",
     "back_url": "index.html",
-    "total_flags": 1
+    "total_flags": 3
   },
   "tiles": [
     {
@@ -71,8 +71,23 @@
         "Total",
         "Overage"
       ],
-      "rows": [],
-      "count": 0
+      "rows": [
+        [
+          "Amad Karamo",
+          "35.27",
+          "7.50",
+          "42.77",
+          "+2.77"
+        ],
+        [
+          "Justin Wascher",
+          "31.75",
+          "22.50",
+          "54.25",
+          "+14.25"
+        ]
+      ],
+      "count": 2
     },
     {
       "id": "unapproved-timecards",
