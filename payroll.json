@@ -360,9 +360,9 @@
     {
       "id": "payroll-unapproved",
       "title": "Unapproved Timecards",
-      "metric": 2,
-      "metric_unit": "shops",
-      "description": "64 timecards still unapproved across the full pay period.",
+      "metric": 1,
+      "metric_unit": "shop",
+      "description": "61 timecards still unapproved across the full pay period.",
       "status": "attention",
       "columns": [
         "Employee",
@@ -736,48 +736,23 @@
           "CX Team",
           "2026-12-10",
           "8.22h"
-        ],
-        [
-          "Dominic Kowalski",
-          "HQ-Non-Kiosk",
-          "2026-12-03",
-          "1.00h"
-        ],
-        [
-          "Dominic Kowalski",
-          "HQ-Non-Kiosk",
-          "2026-12-09",
-          "8.03h"
-        ],
-        [
-          "Dominic Kowalski",
-          "HQ-Non-Kiosk",
-          "2026-12-10",
-          "7.92h"
         ]
       ]
     },
     {
       "id": "payroll-pending-leave",
       "title": "Pending Leave",
-      "metric": 1,
-      "metric_unit": "request",
+      "metric": 0,
+      "metric_unit": "requests",
       "description": "Leave requests overlapping this pay period not yet approved or denied.",
-      "status": "attention",
+      "status": "good",
       "columns": [
         "Employee",
         "Date Start",
         "Date End",
         "Note"
       ],
-      "rows": [
-        [
-          "Cody Sonier",
-          "2026-12-05",
-          "2026-12-05",
-          "SEC Championship Game"
-        ]
-      ]
+      "rows": []
     },
     {
       "id": "payroll-penalty-pay",
@@ -1436,9 +1411,9 @@
     {
       "id": "payroll-approved-not-paid",
       "title": "Approved, Not Yet Paid",
-      "metric": 248,
+      "metric": 215,
       "metric_unit": "timecards",
-      "description": "Hourly timecards approved but not yet marked Paid across 27 shop(s). Should reach 0 before payroll closes.",
+      "description": "Hourly timecards approved but not yet marked Paid across 18 shop(s). Should reach 0 before payroll closes.",
       "status": "attention",
       "columns": [
         "Employee",
@@ -1447,90 +1422,6 @@
         "Hours"
       ],
       "rows": [
-        [
-          "Johnathan Rhodes",
-          "1000 Pittsburgh",
-          "2026-12-10",
-          "8.03h"
-        ],
-        [
-          "Kerrisa Johnson",
-          "1000 Pittsburgh",
-          "2026-12-04",
-          "3.52h"
-        ],
-        [
-          "Kerrisa Johnson",
-          "1000 Pittsburgh",
-          "2026-12-10",
-          "8.03h"
-        ],
-        [
-          "Kyle Gonsiorek",
-          "1000 Pittsburgh",
-          "2026-12-10",
-          "8.02h"
-        ],
-        [
-          "Inessa Samusenko",
-          "1151 Roseville",
-          "2026-12-09",
-          "8.12h"
-        ],
-        [
-          "Sasha Jones",
-          "1151 Roseville",
-          "2026-12-10",
-          "8.05h"
-        ],
-        [
-          "Taji-Mikal Mekki",
-          "1151 Roseville",
-          "2026-12-10",
-          "8.13h"
-        ],
-        [
-          "Amad Karamo",
-          "1425 Basecamp",
-          "2026-12-10",
-          "8.15h"
-        ],
-        [
-          "Dexter Clardy",
-          "1425 Basecamp",
-          "2026-12-10",
-          "7.07h"
-        ],
-        [
-          "Justin Wascher",
-          "1425 Basecamp",
-          "2026-12-10",
-          "7.28h"
-        ],
-        [
-          "Olivia Hubbard",
-          "2900 Minneapolis",
-          "2026-12-10",
-          "8.33h"
-        ],
-        [
-          "Will Mathews",
-          "2900 Minneapolis",
-          "2026-12-10",
-          "8.00h"
-        ],
-        [
-          "Amelia Wagner",
-          "333 Milwaukee",
-          "2026-12-09",
-          "8.33h"
-        ],
-        [
-          "Amelia Wagner",
-          "333 Milwaukee",
-          "2026-12-10",
-          "8.18h"
-        ],
         [
           "Ivory Turner",
           "333 Milwaukee",
@@ -1662,60 +1553,6 @@
           "Ann Arbor - 212 S Main",
           "2026-12-04",
           "9.25h"
-        ],
-        [
-          "Alexander Conklin",
-          "Birmingham - 141 W Maple",
-          "2026-12-09",
-          "8.00h"
-        ],
-        [
-          "Alexander Conklin",
-          "Birmingham - 141 W Maple",
-          "2026-12-10",
-          "8.87h"
-        ],
-        [
-          "Brett",
-          "Birmingham - 141 W Maple",
-          "2026-12-07",
-          "7.90h"
-        ],
-        [
-          "Brett",
-          "Birmingham - 141 W Maple",
-          "2026-12-09",
-          "8.18h"
-        ],
-        [
-          "Brett",
-          "Birmingham - 141 W Maple",
-          "2026-12-10",
-          "0.63h"
-        ],
-        [
-          "Lance Minor",
-          "Birmingham - 141 W Maple",
-          "2026-12-10",
-          "8.00h"
-        ],
-        [
-          "Luke Srinivasan",
-          "Birmingham - 141 W Maple",
-          "2026-12-09",
-          "8.32h"
-        ],
-        [
-          "Luke Srinivasan",
-          "Birmingham - 141 W Maple",
-          "2026-12-10",
-          "8.82h"
-        ],
-        [
-          "Tom",
-          "Birmingham - 141 W Maple",
-          "2026-12-10",
-          "9.60h"
         ],
         [
           "Angelica Albay",
@@ -2234,18 +2071,6 @@
           "8.35h"
         ],
         [
-          "Micah Wheeler",
-          "DC - 3101 M St",
-          "2026-12-10",
-          "8.30h"
-        ],
-        [
-          "Nour-Eddine Seidnaly",
-          "DC - 3101 M St",
-          "2026-12-10",
-          "8.00h"
-        ],
-        [
           "Cole Graham",
           "Dallas - 3699 McKinney",
           "2026-11-28",
@@ -2438,18 +2263,6 @@
           "8.00h"
         ],
         [
-          "Natalie Brown",
-          "HQ-Non-Kiosk",
-          "2026-12-10",
-          "7.70h"
-        ],
-        [
-          "Shelly Postyeni",
-          "HQ-Non-Kiosk",
-          "2026-12-10",
-          "9.08h"
-        ],
-        [
           "Clayton Brown",
           "Houston - 888 Westheimer",
           "2026-11-25",
@@ -2544,12 +2357,6 @@
           "Indianapolis - 8702 Keystone Crossing",
           "2026-12-10",
           "8.48h"
-        ],
-        [
-          "Ian Adams",
-          "New York - Flatiron",
-          "2026-12-10",
-          "8.58h"
         ],
         [
           "Mate Okros",
@@ -2904,36 +2711,6 @@
           "Tampa - 2223 N Westshore",
           "2026-12-10",
           "9.02h"
-        ],
-        [
-          "Abraham Boyd",
-          "Walnut Creek - 147 Broadway",
-          "2026-12-10",
-          "7.72h"
-        ],
-        [
-          "Elbert Wiltz",
-          "Walnut Creek - 147 Broadway",
-          "2026-12-10",
-          "7.72h"
-        ],
-        [
-          "Christian Somma",
-          "Westport - 72 Main St",
-          "2026-12-10",
-          "8.07h"
-        ],
-        [
-          "Jake Friedland",
-          "Westport - 72 Main St",
-          "2026-12-10",
-          "8.20h"
-        ],
-        [
-          "Matthew Reilly",
-          "Westport - 72 Main St",
-          "2026-12-10",
-          "8.20h"
         ]
       ]
     }
