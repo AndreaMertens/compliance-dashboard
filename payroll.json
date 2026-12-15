@@ -4,7 +4,7 @@
     "check_label": "Dec 15, 2026",
     "period_start": "2026-11-25",
     "period_end": "2026-12-10",
-    "last_refreshed_display": "Generated Fri Dec 11, 2026"
+    "last_refreshed_display": "Generated Tue Dec 15, 2026"
   },
   "tiles": [
     {
@@ -759,7 +759,7 @@
       "title": "Penalty Pay",
       "metric": 4,
       "metric_unit": "shops",
-      "description": "91 penalty event(s) (meal/rest breaks, predictability pay, etc.).",
+      "description": "97 penalty event(s) (meal/rest breaks, predictability pay, etc.).",
       "status": "attention",
       "columns": [
         "Employee",
@@ -1309,6 +1309,48 @@
           "0.00h"
         ],
         [
+          "Olivia Hubbard",
+          "2900 Minneapolis",
+          "2026-12-10",
+          "Missed Meal Break Allowance",
+          "0.00h"
+        ],
+        [
+          "Olivia Hubbard",
+          "2900 Minneapolis",
+          "2026-12-10",
+          "Missed Rest Break Allowance",
+          "0.00h"
+        ],
+        [
+          "Olivia Hubbard",
+          "2900 Minneapolis",
+          "2026-12-10",
+          "Missed Rest Break Allowance",
+          "0.00h"
+        ],
+        [
+          "Will Mathews",
+          "2900 Minneapolis",
+          "2026-12-10",
+          "Missed Meal Break Allowance",
+          "0.00h"
+        ],
+        [
+          "Will Mathews",
+          "2900 Minneapolis",
+          "2026-12-10",
+          "Missed Rest Break Allowance",
+          "0.00h"
+        ],
+        [
+          "Will Mathews",
+          "2900 Minneapolis",
+          "2026-12-10",
+          "Missed Rest Break Allowance",
+          "0.00h"
+        ],
+        [
           "Andrea Calderon",
           "Chicago - 840 W Armitage",
           "2026-11-27",
@@ -1411,9 +1453,9 @@
     {
       "id": "payroll-approved-not-paid",
       "title": "Approved, Not Yet Paid",
-      "metric": 215,
+      "metric": 216,
       "metric_unit": "timecards",
-      "description": "Hourly timecards approved but not yet marked Paid across 18 shop(s). Should reach 0 before payroll closes.",
+      "description": "Hourly timecards approved but not yet marked Paid across 19 shop(s). Should reach 0 before payroll closes.",
       "status": "attention",
       "columns": [
         "Employee",
@@ -1487,6 +1529,12 @@
           "333 Milwaukee",
           "2026-12-09",
           "9.80h"
+        ],
+        [
+          "Kelly Sears",
+          "7875 Cincinnati",
+          "2026-12-10",
+          "0.50h"
         ],
         [
           "Clayton Brown",
