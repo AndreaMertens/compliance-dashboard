@@ -4,15 +4,15 @@
     "check_label": "Dec 31, 2026",
     "period_start": "2026-12-11",
     "period_end": "2026-12-28",
-    "last_refreshed_display": "Generated Thu Dec 17, 2026"
+    "last_refreshed_display": "Generated Fri Dec 18, 2026"
   },
   "tiles": [
     {
       "id": "payroll-long-shifts",
       "title": "Long Shift Penalties",
-      "metric": 4,
+      "metric": 9,
       "metric_unit": "shifts",
-      "description": "Shifts over 10 hours across 3 shop(s). OT and spread premiums may apply.",
+      "description": "Shifts over 10 hours across 5 shop(s). OT and spread premiums may apply.",
       "status": "attention",
       "columns": [
         "Employee",
@@ -48,19 +48,59 @@
           "10.72h"
         ],
         [
+          "Gloria Alexander",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-14",
+          "8:30 AM",
+          "7:00 PM",
+          "10.50h"
+        ],
+        [
+          "William Green",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-16",
+          "9:30 AM",
+          "8:00 PM",
+          "10.50h"
+        ],
+        [
+          "Gloria Alexander",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-15",
+          "8:38 AM",
+          "6:59 PM",
+          "10.35h"
+        ],
+        [
           "Mate Okros",
           "Philadelphia - 1702 Walnut",
           "2026-12-11",
           "8:22 AM",
           "6:42 PM",
           "10.33h"
+        ],
+        [
+          "Ivory Turner",
+          "333 Milwaukee",
+          "2026-12-17",
+          "8:35 AM",
+          "6:55 PM",
+          "10.33h"
+        ],
+        [
+          "Gloria Alexander",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-12",
+          "8:44 AM",
+          "7:00 PM",
+          "10.27h"
         ]
       ]
     },
     {
       "id": "payroll-short-shifts",
       "title": "Short Shifts",
-      "metric": 2,
+      "metric": 3,
       "metric_unit": "shifts",
       "description": "Approved timecards under 20 minutes across 1 shop(s). Likely accidental punches or mis-approvals to clean up before payroll closes.",
       "status": "attention",
@@ -73,6 +113,14 @@
         "Hours"
       ],
       "rows": [
+        [
+          "Andrew Bell",
+          "Chicago - 840 W Armitage",
+          "2026-12-16",
+          "10:00 PM",
+          "10:00 PM",
+          "0.00h"
+        ],
         [
           "Jonathan Gunderlach",
           "Chicago - 840 W Armitage",
@@ -111,9 +159,9 @@
     {
       "id": "payroll-unapproved",
       "title": "Unapproved Timecards",
-      "metric": 41,
+      "metric": 42,
       "metric_unit": "shops",
-      "description": "291 timecards still unapproved across the full pay period.",
+      "description": "272 timecards still unapproved across the full pay period.",
       "status": "attention",
       "columns": [
         "Employee",
@@ -122,246 +170,6 @@
         "Hours"
       ],
       "rows": [
-        [
-          "Lisa Johnson",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Heather Sexton",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "10.00h"
-        ],
-        [
-          "Ivan Steinhoff-Arnot",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.50h"
-        ],
-        [
-          "Jeremy McMullen",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "10.00h"
-        ],
-        [
-          "Sean Parvin",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Caleb Sebring",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Lisa Stahl",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "8.83h"
-        ],
-        [
-          "Robert",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "10.00h"
-        ],
-        [
-          "Holley Berky",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Dylan Rodriguez",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Aaron Frazier",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "7.00h"
-        ],
-        [
-          "Nikki",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "8.10h"
-        ],
-        [
-          "Molly Meisner",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Darien Kenny",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Jerome Wilson",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Noor Rammuny",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Jody Twichell",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Michael",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Skylar Logsdon",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Demetrius Sanders",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "8.10h"
-        ],
-        [
-          "Emanuel Williams",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "8.95h"
-        ],
-        [
-          "Mario Aguirre",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Billy Bates",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Dominique Mckenney",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Devin",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Jonathan Hamm",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "8.27h"
-        ],
-        [
-          "Michael",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Aaron Pedler",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Jerry Ramos",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "8.93h"
-        ],
-        [
-          "Emily Webb",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Tamara Stalter",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Alexander Bradley-Knoll",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Samuel Rose",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Ethan Morga",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Melanie Pawlak",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Kristy Misitano",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Ryan Kershner",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Kira Robbins",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
-        [
-          "Sadie MacDougall",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "8.93h"
-        ],
-        [
-          "Paul Gutierrez",
-          "HQ - Warehouse",
-          "2026-12-17",
-          "9.00h"
-        ],
         [
           "Ysa",
           "CX Team",
@@ -552,37 +360,247 @@
           "Ysa",
           "CX Team",
           "2026-12-17",
-          "8.00h"
+          "9.13h"
         ],
         [
           "Erika",
           "CX Team",
           "2026-12-17",
-          "8.00h"
+          "9.62h"
         ],
         [
           "Jen",
           "CX Team",
           "2026-12-17",
-          "8.00h"
+          "8.17h"
         ],
         [
           "Angelica Albay",
           "CX Team",
           "2026-12-17",
-          "8.00h"
+          "8.77h"
+        ],
+        [
+          "Cherry Cristel Fabreag",
+          "CX Team",
+          "2026-12-17",
+          "9.23h"
         ],
         [
           "Jessica Tanchingco",
           "CX Team",
           "2026-12-17",
-          "8.00h"
+          "9.00h"
         ],
         [
           "Ferlle Martinez",
           "CX Team",
           "2026-12-17",
+          "17.88h"
+        ],
+        [
+          "Ysa",
+          "CX Team",
+          "2026-12-18",
           "8.00h"
+        ],
+        [
+          "Erika",
+          "CX Team",
+          "2026-12-18",
+          "8.00h"
+        ],
+        [
+          "Jen",
+          "CX Team",
+          "2026-12-18",
+          "8.00h"
+        ],
+        [
+          "Angelica Albay",
+          "CX Team",
+          "2026-12-18",
+          "8.00h"
+        ],
+        [
+          "Jessica Tanchingco",
+          "CX Team",
+          "2026-12-18",
+          "8.00h"
+        ],
+        [
+          "Lisa Johnson",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Ivan Steinhoff-Arnot",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.50h"
+        ],
+        [
+          "Jeremy McMullen",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "10.00h"
+        ],
+        [
+          "Sean Parvin",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Caleb Sebring",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Lisa Stahl",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Holley Berky",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Dylan Rodriguez",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Aaron Frazier",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "6.97h"
+        ],
+        [
+          "Nikki",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "8.18h"
+        ],
+        [
+          "Molly Meisner",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Darien Kenny",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Noor Rammuny",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Jody Twichell",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Michael",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Skylar Logsdon",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Demetrius Sanders",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "8.18h"
+        ],
+        [
+          "Emanuel Williams",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "8.95h"
+        ],
+        [
+          "Brennan Lakatos",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Billy Bates",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Dustin Nguyen",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "8.93h"
+        ],
+        [
+          "Michael",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Aaron Pedler",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Jerry Ramos",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "8.93h"
+        ],
+        [
+          "Emily Webb",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Samuel Rose",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Ethan Morga",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Melanie Pawlak",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
+        ],
+        [
+          "Sadie MacDougall",
+          "HQ - Warehouse",
+          "2026-12-18",
+          "9.00h"
         ],
         [
           "Brett",
@@ -699,112 +717,22 @@
           "8.17h"
         ],
         [
-          "Gloria Alexander",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-12",
-          "10.27h"
-        ],
-        [
-          "Hansi",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-12",
-          "8.07h"
-        ],
-        [
-          "Andrew Smith",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-12",
-          "8.17h"
-        ],
-        [
-          "Gloria Alexander",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-13",
-          "1.02h"
-        ],
-        [
-          "William Green",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-13",
-          "7.53h"
-        ],
-        [
-          "Hansi",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-13",
-          "8.97h"
-        ],
-        [
-          "John Khano",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-13",
-          "7.73h"
-        ],
-        [
-          "Marco Galindo",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-13",
-          "7.55h"
-        ],
-        [
-          "William Green",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-14",
-          "8.42h"
-        ],
-        [
-          "Marco Galindo",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-14",
-          "8.05h"
-        ],
-        [
-          "Gloria Alexander",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-15",
-          "10.35h"
-        ],
-        [
-          "William Green",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-15",
-          "9.57h"
-        ],
-        [
-          "Marco Galindo",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-15",
-          "8.13h"
-        ],
-        [
-          "Jules",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-15",
-          "7.90h"
-        ],
-        [
-          "Ryland Sanders",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-16",
-          "8.52h"
-        ],
-        [
-          "Marco Galindo",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-16",
-          "8.25h"
-        ],
-        [
-          "Jules",
-          "Scottsdale - Scottsdale Quarte",
-          "2026-12-16",
-          "8.03h"
-        ],
-        [
-          "Gloria Alexander",
-          "Scottsdale - Scottsdale Quarte",
+          "Lance Minor",
+          "Birmingham - 141 W Maple",
           "2026-12-17",
-          "10.00h"
+          "8.33h"
+        ],
+        [
+          "Alexander Conklin",
+          "Birmingham - 141 W Maple",
+          "2026-12-17",
+          "8.40h"
+        ],
+        [
+          "Tom",
+          "Birmingham - 141 W Maple",
+          "2026-12-17",
+          "5.83h"
         ],
         [
           "Christian Van Dam",
@@ -909,6 +837,18 @@
           "7.83h"
         ],
         [
+          "Christian Van Dam",
+          "17250 Omaha",
+          "2026-12-17",
+          "9.03h"
+        ],
+        [
+          "Dane Weston",
+          "17250 Omaha",
+          "2026-12-17",
+          "8.08h"
+        ],
+        [
           "Mate Okros",
           "Philadelphia - 1702 Walnut",
           "2026-12-14",
@@ -987,6 +927,36 @@
           "8.27h"
         ],
         [
+          "Stephen Williams II",
+          "Philadelphia - 1702 Walnut",
+          "2026-12-17",
+          "8.15h"
+        ],
+        [
+          "Mate Okros",
+          "Philadelphia - 1702 Walnut",
+          "2026-12-17",
+          "8.18h"
+        ],
+        [
+          "Fabio Santos Panisson",
+          "Philadelphia - 1702 Walnut",
+          "2026-12-17",
+          "7.30h"
+        ],
+        [
+          "Kendra Johnson",
+          "Philadelphia - 1702 Walnut",
+          "2026-12-17",
+          "8.07h"
+        ],
+        [
+          "Alejandro Serp",
+          "Philadelphia - 1702 Walnut",
+          "2026-12-17",
+          "8.30h"
+        ],
+        [
           "Ivan Rhodes",
           "Tampa - 2223 N Westshore",
           "2026-12-14",
@@ -1056,25 +1026,19 @@
           "Yasmeen Khan",
           "Tampa - 2223 N Westshore",
           "2026-12-17",
-          "9.00h"
+          "9.73h"
         ],
         [
-          "Yotwarit Kornwoodtikun",
-          "DC - 3101 M St",
-          "2026-12-13",
-          "8.40h"
+          "Antowane Oliver",
+          "Tampa - 2223 N Westshore",
+          "2026-12-17",
+          "9.52h"
         ],
         [
-          "Nour-Eddine Seidnaly",
-          "DC - 3101 M St",
-          "2026-12-13",
-          "8.37h"
-        ],
-        [
-          "Andrew Le",
-          "DC - 3101 M St",
-          "2026-12-13",
-          "7.90h"
+          "Ivan Rhodes",
+          "Tampa - 2223 N Westshore",
+          "2026-12-17",
+          "8.28h"
         ],
         [
           "Bryce",
@@ -1125,100 +1089,22 @@
           "8.15h"
         ],
         [
-          "Shelly Postyeni",
-          "HQ-Non-Kiosk",
-          "2026-12-15",
-          "8.57h"
-        ],
-        [
-          "Natalie Brown",
-          "HQ-Non-Kiosk",
-          "2026-12-15",
-          "7.87h"
-        ],
-        [
-          "Dominic Kowalski",
-          "HQ-Non-Kiosk",
-          "2026-12-15",
-          "8.10h"
-        ],
-        [
-          "Shelly Postyeni",
-          "HQ-Non-Kiosk",
-          "2026-12-16",
-          "4.88h"
-        ],
-        [
-          "Natalie Brown",
-          "HQ-Non-Kiosk",
-          "2026-12-16",
-          "8.05h"
-        ],
-        [
-          "Dominic Kowalski",
-          "HQ-Non-Kiosk",
-          "2026-12-16",
+          "Yotwarit Kornwoodtikun",
+          "DC - 3101 M St",
+          "2026-12-17",
           "8.28h"
         ],
         [
-          "Shelly Postyeni",
-          "HQ-Non-Kiosk",
+          "Nour-Eddine Seidnaly",
+          "DC - 3101 M St",
           "2026-12-17",
-          "1.00h"
+          "8.22h"
         ],
         [
-          "Natalie Brown",
-          "HQ-Non-Kiosk",
+          "Micah Wheeler",
+          "DC - 3101 M St",
           "2026-12-17",
-          "1.00h"
-        ],
-        [
-          "Dominic Kowalski",
-          "HQ-Non-Kiosk",
-          "2026-12-17",
-          "1.00h"
-        ],
-        [
-          "Ethan Platt",
-          "Westport - 72 Main St",
-          "2026-12-15",
-          "5.85h"
-        ],
-        [
-          "Christian Somma",
-          "Westport - 72 Main St",
-          "2026-12-15",
-          "7.93h"
-        ],
-        [
-          "Samuel Adams",
-          "Westport - 72 Main St",
-          "2026-12-15",
-          "8.32h"
-        ],
-        [
-          "Jake Friedland",
-          "Westport - 72 Main St",
-          "2026-12-16",
-          "8.17h"
-        ],
-        [
-          "Matthew Reilly",
-          "Westport - 72 Main St",
-          "2026-12-16",
-          "8.20h"
-        ],
-        [
-          "Christian Somma",
-          "Westport - 72 Main St",
-          "2026-12-16",
-          "8.27h"
-        ],
-        [
-          "Samuel Adams",
-          "Westport - 72 Main St",
-          "2026-12-16",
-          "7.65h"
+          "8.57h"
         ],
         [
           "Jacob Raderer",
@@ -1257,6 +1143,24 @@
           "8.43h"
         ],
         [
+          "Jhaidyn Brown",
+          "St. Louis",
+          "2026-12-17",
+          "9.43h"
+        ],
+        [
+          "Jacob Raderer",
+          "St. Louis",
+          "2026-12-17",
+          "8.13h"
+        ],
+        [
+          "Quan Williams",
+          "St. Louis",
+          "2026-12-17",
+          "8.40h"
+        ],
+        [
           "Jacob McLaughlin",
           "Newport Beach - Fashion Island",
           "2026-12-14",
@@ -1293,166 +1197,16 @@
           "7.48h"
         ],
         [
-          "Roxana Artiles",
-          "Fort Lauderdale - 1016 E",
-          "2026-12-16",
-          "7.67h"
+          "Elias Salgado",
+          "Newport Beach - Fashion Island",
+          "2026-12-17",
+          "8.22h"
         ],
         [
-          "farhan Khandaker",
-          "Fort Lauderdale - 1016 E",
-          "2026-12-16",
-          "8.05h"
-        ],
-        [
-          "Ceara McKegney",
-          "Fort Lauderdale - 1016 E",
-          "2026-12-16",
-          "7.55h"
-        ],
-        [
-          "Cody Crites",
-          "Fort Lauderdale - 1016 E",
-          "2026-12-16",
-          "8.10h"
-        ],
-        [
-          "Sophia Behar",
-          "Fort Lauderdale - 1016 E",
-          "2026-12-16",
-          "3.12h"
-        ],
-        [
-          "Alexander Tichy",
-          "Fort Lauderdale - 1016 E",
-          "2026-12-16",
-          "7.80h"
-        ],
-        [
-          "Ivory Turner",
-          "333 Milwaukee",
-          "2026-12-13",
-          "8.90h"
-        ],
-        [
-          "Oliver Roa",
-          "333 Milwaukee",
-          "2026-12-13",
-          "7.43h"
-        ],
-        [
-          "Oliver Roa",
-          "333 Milwaukee",
-          "2026-12-14",
+          "Jennifer Martinez",
+          "Newport Beach - Fashion Island",
+          "2026-12-17",
           "8.18h"
-        ],
-        [
-          "Amelia Wagner",
-          "333 Milwaukee",
-          "2026-12-15",
-          "8.07h"
-        ],
-        [
-          "Oliver Roa",
-          "333 Milwaukee",
-          "2026-12-15",
-          "8.17h"
-        ],
-        [
-          "Ivory Turner",
-          "333 Milwaukee",
-          "2026-12-16",
-          "8.90h"
-        ],
-        [
-          "Charles Wolff",
-          "Kansas City - 321 Nichols Rd",
-          "2026-12-15",
-          "8.18h"
-        ],
-        [
-          "Stephen Kent",
-          "Kansas City - 321 Nichols Rd",
-          "2026-12-15",
-          "8.32h"
-        ],
-        [
-          "Charles Wolff",
-          "Kansas City - 321 Nichols Rd",
-          "2026-12-16",
-          "8.13h"
-        ],
-        [
-          "Stephen Kent",
-          "Kansas City - 321 Nichols Rd",
-          "2026-12-16",
-          "8.38h"
-        ],
-        [
-          "Cade Snider",
-          "Kansas City - 321 Nichols Rd",
-          "2026-12-16",
-          "8.05h"
-        ],
-        [
-          "Cooper Betancourt",
-          "Dedham",
-          "2026-12-16",
-          "8.30h"
-        ],
-        [
-          "Chloe Mason",
-          "Dedham",
-          "2026-12-16",
-          "8.00h"
-        ],
-        [
-          "Silvio Wong",
-          "Dedham",
-          "2026-12-16",
-          "8.40h"
-        ],
-        [
-          "Andrew Kim",
-          "Dedham",
-          "2026-12-16",
-          "8.30h"
-        ],
-        [
-          "Jason Schaaf",
-          "Dedham",
-          "2026-12-16",
-          "8.30h"
-        ],
-        [
-          "Dawson Plott",
-          "Dallas - 3699 McKinney",
-          "2026-12-15",
-          "8.07h"
-        ],
-        [
-          "Cole Graham",
-          "Dallas - 3699 McKinney",
-          "2026-12-15",
-          "8.23h"
-        ],
-        [
-          "Danniella Arishaba",
-          "Dallas - 3699 McKinney",
-          "2026-12-15",
-          "8.08h"
-        ],
-        [
-          "Cole Graham",
-          "Dallas - 3699 McKinney",
-          "2026-12-16",
-          "8.32h"
-        ],
-        [
-          "James Robinson",
-          "Dallas - 3699 McKinney",
-          "2026-12-16",
-          "8.17h"
         ],
         [
           "Ravon Gillum Jr",
@@ -1485,208 +1239,22 @@
           "6.28h"
         ],
         [
-          "Kaylee",
-          "234 Bellevue Square",
-          "2026-12-15",
-          "8.13h"
-        ],
-        [
-          "Tianah Sanders",
-          "234 Bellevue Square",
-          "2026-12-15",
-          "8.18h"
-        ],
-        [
-          "Leng Tshua",
-          "234 Bellevue Square",
-          "2026-12-16",
-          "8.15h"
-        ],
-        [
-          "Kaylee",
-          "234 Bellevue Square",
-          "2026-12-16",
-          "8.13h"
-        ],
-        [
-          "Tianah Sanders",
-          "234 Bellevue Square",
-          "2026-12-16",
-          "8.12h"
-        ],
-        [
-          "Inessa Samusenko",
-          "1151 Roseville",
-          "2026-12-15",
-          "8.53h"
-        ],
-        [
-          "Taji-Mikal Mekki",
-          "1151 Roseville",
-          "2026-12-15",
-          "7.93h"
-        ],
-        [
-          "Inessa Samusenko",
-          "1151 Roseville",
-          "2026-12-16",
-          "8.53h"
-        ],
-        [
-          "Sasha Jones",
-          "1151 Roseville",
-          "2026-12-16",
-          "7.98h"
-        ],
-        [
-          "Taji-Mikal Mekki",
-          "1151 Roseville",
-          "2026-12-16",
-          "8.50h"
-        ],
-        [
-          "Nicholas Compton",
-          "Salt Lake City - 50 E Main St. N",
-          "2026-12-16",
-          "5.52h"
-        ],
-        [
-          "Naomi Gilmore",
-          "Salt Lake City - 50 E Main St. N",
-          "2026-12-16",
-          "8.45h"
-        ],
-        [
-          "Jeffrey Rollins",
-          "Salt Lake City - 50 E Main St. N",
-          "2026-12-16",
-          "8.92h"
-        ],
-        [
-          "Cameron Randall",
-          "Salt Lake City - 50 E Main St. N",
-          "2026-12-16",
-          "8.33h"
-        ],
-        [
-          "Elliot Gallon",
-          "Houston - 888 Westheimer",
-          "2026-12-15",
-          "8.00h"
-        ],
-        [
-          "Aunhale Tastad",
-          "Houston - 888 Westheimer",
-          "2026-12-16",
-          "4.83h"
-        ],
-        [
-          "Andrew Reed",
-          "Houston - 888 Westheimer",
-          "2026-12-16",
-          "8.00h"
-        ],
-        [
-          "Elliot Gallon",
-          "Houston - 888 Westheimer",
-          "2026-12-16",
-          "8.02h"
-        ],
-        [
-          "Alex Cichy",
-          "Denver - 2800 E 2nd Ave",
-          "2026-12-16",
-          "7.68h"
-        ],
-        [
-          "Parker Hill",
-          "Denver - 2800 E 2nd Ave",
-          "2026-12-16",
-          "8.10h"
-        ],
-        [
-          "Nasya Ramirez",
-          "Denver - 2800 E 2nd Ave",
-          "2026-12-16",
-          "8.12h"
-        ],
-        [
-          "Parker Hill",
-          "Denver - 2800 E 2nd Ave",
-          "2026-12-16",
-          "8.10h"
-        ],
-        [
-          "Michael",
-          "Cleveland - 251 Main Street",
-          "2026-12-16",
-          "8.57h"
-        ],
-        [
-          "Brenna Roberts",
-          "Cleveland - 251 Main Street",
-          "2026-12-16",
-          "8.33h"
-        ],
-        [
-          "Michael",
-          "Cleveland - 251 Main Street",
-          "2026-12-16",
-          "8.57h"
-        ],
-        [
-          "Alyssa Calfee",
-          "Cleveland - 251 Main Street",
-          "2026-12-16",
-          "8.20h"
-        ],
-        [
-          "Eric Garcia",
-          "Boston - 201 Newbury Street",
-          "2026-12-16",
-          "6.82h"
-        ],
-        [
-          "Julie Dang",
-          "Boston - 201 Newbury Street",
-          "2026-12-16",
-          "8.45h"
-        ],
-        [
-          "William Hatton",
-          "Boston - 201 Newbury Street",
-          "2026-12-16",
-          "8.72h"
-        ],
-        [
-          "Anne Malloy",
-          "Boston - 201 Newbury Street",
+          "Gavin McCool",
+          "Ann Arbor - 212 S Main",
           "2026-12-17",
-          "8.50h"
+          "9.07h"
         ],
         [
-          "Abigail Miller",
-          "7900 Louisville",
-          "2026-12-15",
-          "5.18h"
+          "Ravon Gillum Jr",
+          "Ann Arbor - 212 S Main",
+          "2026-12-17",
+          "8.23h"
         ],
         [
-          "Evan Redding",
-          "7900 Louisville",
-          "2026-12-15",
-          "7.67h"
-        ],
-        [
-          "Abigail Miller",
-          "7900 Louisville",
-          "2026-12-16",
-          "8.28h"
-        ],
-        [
-          "Evan Redding",
-          "7900 Louisville",
-          "2026-12-16",
-          "7.68h"
+          "Zachery Linfield",
+          "Ann Arbor - 212 S Main",
+          "2026-12-17",
+          "7.97h"
         ],
         [
           "Zachary Jaffe",
@@ -1713,22 +1281,148 @@
           "8.47h"
         ],
         [
-          "Maximilian Pinto",
-          "La Jolla - 7857 Girard Ave",
-          "2026-12-16",
-          "4.98h"
+          "Zachary Jaffe",
+          "214 Orlando",
+          "2026-12-17",
+          "8.00h"
         ],
         [
-          "Casey Sandoval",
-          "La Jolla - 7857 Girard Ave",
-          "2026-12-16",
-          "7.97h"
+          "Julio Rodriguez",
+          "214 Orlando",
+          "2026-12-17",
+          "8.00h"
         ],
         [
-          "Brendan Muldoon",
-          "La Jolla - 7857 Girard Ave",
+          "Thomas Quartarella",
+          "214 Orlando",
+          "2026-12-17",
+          "8.00h"
+        ],
+        [
+          "Dominic Kowalski",
+          "HQ-Non-Kiosk",
+          "2026-12-15",
+          "8.10h"
+        ],
+        [
+          "Dominic Kowalski",
+          "HQ-Non-Kiosk",
           "2026-12-16",
-          "7.72h"
+          "8.28h"
+        ],
+        [
+          "Natalie Brown",
+          "HQ-Non-Kiosk",
+          "2026-12-17",
+          "8.15h"
+        ],
+        [
+          "Dominic Kowalski",
+          "HQ-Non-Kiosk",
+          "2026-12-17",
+          "8.92h"
+        ],
+        [
+          "Natalie Brown",
+          "HQ-Non-Kiosk",
+          "2026-12-18",
+          "1.00h"
+        ],
+        [
+          "Dominic Kowalski",
+          "HQ-Non-Kiosk",
+          "2026-12-18",
+          "1.00h"
+        ],
+        [
+          "Chloe Mason",
+          "Dedham",
+          "2026-12-16",
+          "8.00h"
+        ],
+        [
+          "Cooper Betancourt",
+          "Dedham",
+          "2026-12-17",
+          "8.83h"
+        ],
+        [
+          "Dillon Stanas",
+          "Dedham",
+          "2026-12-17",
+          "9.03h"
+        ],
+        [
+          "Cameron Merenda",
+          "Dedham",
+          "2026-12-17",
+          "8.83h"
+        ],
+        [
+          "Chloe Mason",
+          "Dedham",
+          "2026-12-17",
+          "8.80h"
+        ],
+        [
+          "Abigail Miller",
+          "7900 Louisville",
+          "2026-12-15",
+          "5.18h"
+        ],
+        [
+          "Evan Redding",
+          "7900 Louisville",
+          "2026-12-15",
+          "7.67h"
+        ],
+        [
+          "Abigail Miller",
+          "7900 Louisville",
+          "2026-12-16",
+          "8.28h"
+        ],
+        [
+          "Evan Redding",
+          "7900 Louisville",
+          "2026-12-16",
+          "7.68h"
+        ],
+        [
+          "Abigail Miller",
+          "7900 Louisville",
+          "2026-12-17",
+          "8.40h"
+        ],
+        [
+          "Nicole Scott",
+          "7875 Cincinnati",
+          "2026-12-17",
+          "8.27h"
+        ],
+        [
+          "Todd Wasserman",
+          "7875 Cincinnati",
+          "2026-12-17",
+          "8.38h"
+        ],
+        [
+          "Kelly Sears",
+          "7875 Cincinnati",
+          "2026-12-17",
+          "8.28h"
+        ],
+        [
+          "Matt Van Valkenburgh",
+          "7875 Cincinnati",
+          "2026-12-17",
+          "8.20h"
+        ],
+        [
+          "Nicole Scott",
+          "7875 Cincinnati",
+          "2026-12-17",
+          "8.27h"
         ],
         [
           "Evan",
@@ -1749,6 +1443,90 @@
           "9.57h"
         ],
         [
+          "Evan",
+          "696 Lynnfield",
+          "2026-12-17",
+          "7.03h"
+        ],
+        [
+          "Marian Claure arias",
+          "696 Lynnfield",
+          "2026-12-17",
+          "10.23h"
+        ],
+        [
+          "Ethan Platt",
+          "Westport - 72 Main St",
+          "2026-12-17",
+          "8.25h"
+        ],
+        [
+          "Matthew Reilly",
+          "Westport - 72 Main St",
+          "2026-12-17",
+          "8.32h"
+        ],
+        [
+          "Christian Somma",
+          "Westport - 72 Main St",
+          "2026-12-17",
+          "8.18h"
+        ],
+        [
+          "Ethan Platt",
+          "Westport - 72 Main St",
+          "2026-12-18",
+          "8.00h"
+        ],
+        [
+          "Yoseph Woldu",
+          "New York - 57 Spring",
+          "2026-12-16",
+          "8.47h"
+        ],
+        [
+          "Jacob Padilla",
+          "New York - 57 Spring",
+          "2026-12-16",
+          "8.23h"
+        ],
+        [
+          "Yoseph Woldu",
+          "New York - 57 Spring",
+          "2026-12-17",
+          "8.48h"
+        ],
+        [
+          "Jacob Padilla",
+          "New York - 57 Spring",
+          "2026-12-17",
+          "8.28h"
+        ],
+        [
+          "Andrea Calderon",
+          "Chicago - 840 W Armitage",
+          "2026-12-17",
+          "7.75h"
+        ],
+        [
+          "Viktoriia Fedorchak",
+          "Chicago - 840 W Armitage",
+          "2026-12-17",
+          "8.13h"
+        ],
+        [
+          "Christian Loar",
+          "Chicago - 840 W Armitage",
+          "2026-12-17",
+          "8.05h"
+        ],
+        [
+          "Jeffrey Spano",
+          "Chicago - 840 W Armitage",
+          "2026-12-17",
+          "8.15h"
+        ],
+        [
           "Leeanna Wright",
           "103 Greenville",
           "2026-12-15",
@@ -1767,52 +1545,82 @@
           "1.38h"
         ],
         [
-          "Abraham Boyd",
-          "Walnut Creek - 147 Broadway",
-          "2026-12-16",
-          "7.72h"
+          "Matthew Lumsden",
+          "103 Greenville",
+          "2026-12-17",
+          "8.75h"
         ],
         [
-          "Jeremy Raymer",
-          "Walnut Creek - 147 Broadway",
-          "2026-12-16",
-          "7.95h"
+          "Trent Bansak",
+          "Greenwich Avenue",
+          "2026-12-17",
+          "7.98h"
         ],
         [
-          "Yoseph Woldu",
-          "New York - 57 Spring",
-          "2026-12-16",
-          "8.47h"
+          "Jose Cruz",
+          "Greenwich Avenue",
+          "2026-12-17",
+          "8.70h"
         ],
         [
-          "Jacob Padilla",
-          "New York - 57 Spring",
-          "2026-12-16",
-          "8.23h"
+          "Jose Cruz",
+          "Greenwich Avenue",
+          "2026-12-18",
+          "8.00h"
         ],
         [
-          "Andrew Bell",
-          "Chicago - 840 W Armitage",
-          "2026-12-16",
-          "0.00h"
+          "Peter Kitt",
+          "Denver - 2800 E 2nd Ave",
+          "2026-12-17",
+          "8.25h"
         ],
         [
-          "Holden Tamblyn",
-          "Chicago - 840 W Armitage",
-          "2026-12-16",
-          "7.40h"
-        ],
-        [
-          "Meghan Rolfs",
-          "4000 New Orleans",
-          "2026-12-15",
+          "Nasya Ramirez",
+          "Denver - 2800 E 2nd Ave",
+          "2026-12-17",
           "8.30h"
         ],
         [
-          "James Clay",
-          "4000 New Orleans",
-          "2026-12-15",
-          "6.93h"
+          "D'Angelo Rivas",
+          "Denver - 2800 E 2nd Ave",
+          "2026-12-17",
+          "8.07h"
+        ],
+        [
+          "Dawson Plott",
+          "Dallas - 3699 McKinney",
+          "2026-12-17",
+          "8.27h"
+        ],
+        [
+          "Danniella Arishaba",
+          "Dallas - 3699 McKinney",
+          "2026-12-17",
+          "8.32h"
+        ],
+        [
+          "Kweshaan Thomas",
+          "Dallas - 3699 McKinney",
+          "2026-12-17",
+          "8.18h"
+        ],
+        [
+          "Clayton Brown",
+          "822 City Centre",
+          "2026-12-17",
+          "7.77h"
+        ],
+        [
+          "Devin Henderson",
+          "822 City Centre",
+          "2026-12-17",
+          "8.40h"
+        ],
+        [
+          "Carlos Velasco Davila",
+          "822 City Centre",
+          "2026-12-17",
+          "8.55h"
         ],
         [
           "Kyle Gonsiorek",
@@ -1827,6 +1635,12 @@
           "8.43h"
         ],
         [
+          "Kyle Gonsiorek",
+          "3055 Buffalo",
+          "2026-12-17",
+          "8.38h"
+        ],
+        [
           "Danielle Woody",
           "10250 Century City",
           "2026-12-15",
@@ -1839,34 +1653,154 @@
           "8.50h"
         ],
         [
+          "Marcus Karlsson",
+          "10250 Century City",
+          "2026-12-17",
+          "8.00h"
+        ],
+        [
+          "Nicholas Compton",
+          "Salt Lake City - 50 E Main St. N",
+          "2026-12-17",
+          "8.28h"
+        ],
+        [
+          "Val Simanca Delgado",
+          "Salt Lake City - 50 E Main St. N",
+          "2026-12-17",
+          "4.92h"
+        ],
+        [
+          "Gabriel Gonzalez",
+          "Miami - Brickell",
+          "2026-12-17",
+          "8.70h"
+        ],
+        [
+          "Adrian Santana",
+          "Miami - Brickell",
+          "2026-12-17",
+          "8.00h"
+        ],
+        [
           "Danielle Woody",
           "Manhattan Beach - The Point",
           "2026-12-16",
           "8.13h"
         ],
         [
-          "Charles Montana",
-          "785 Naples",
-          "2026-12-16",
-          "8.80h"
-        ],
-        [
-          "Elizabeth Staffiera",
-          "4002 Columbus",
+          "Christina Byrd",
+          "Manhattan Beach - The Point",
           "2026-12-17",
+          "8.50h"
+        ],
+        [
+          "Charles Wolff",
+          "Kansas City - 321 Nichols Rd",
+          "2026-12-17",
+          "8.30h"
+        ],
+        [
+          "Stephen Kent",
+          "Kansas City - 321 Nichols Rd",
+          "2026-12-17",
+          "8.83h"
+        ],
+        [
+          "Christian Bussman",
+          "Indianapolis - 8702 Keystone Crossing",
+          "2026-12-17",
+          "8.08h"
+        ],
+        [
+          "Jakob Poore",
+          "Indianapolis - 8702 Keystone Crossing",
+          "2026-12-17",
+          "7.98h"
+        ],
+        [
+          "Andrew Reed",
+          "Houston - 888 Westheimer",
+          "2026-12-17",
+          "8.25h"
+        ],
+        [
+          "Elliot Gallon",
+          "Houston - 888 Westheimer",
+          "2026-12-17",
+          "8.02h"
+        ],
+        [
+          "Olivia Hubbard",
+          "2900 Minneapolis",
+          "2026-12-17",
+          "8.30h"
+        ],
+        [
+          "Will Mathews",
+          "2900 Minneapolis",
+          "2026-12-17",
+          "8.03h"
+        ],
+        [
+          "Kaylee",
+          "234 Bellevue Square",
+          "2026-12-17",
+          "8.17h"
+        ],
+        [
+          "Tianah Sanders",
+          "234 Bellevue Square",
+          "2026-12-17",
+          "8.22h"
+        ],
+        [
+          "William Green",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-17",
+          "14.92h"
+        ],
+        [
+          "Davids Rozitis",
+          "New York - Flatiron",
+          "2026-12-17",
+          "10.00h"
+        ],
+        [
+          "Roxana Artiles",
+          "Fort Lauderdale - 1016 E",
+          "2026-12-18",
           "8.00h"
         ],
         [
-          "Brian Redington",
+          "Jackson Reid",
+          "629 Alexandria",
+          "2026-12-17",
+          "8.15h"
+        ],
+        [
+          "James Clay",
+          "4000 New Orleans",
+          "2026-12-17",
+          "8.30h"
+        ],
+        [
+          "Antonio Castaneda Gonzalez",
           "1805 Boulder",
-          "2026-12-16",
-          "8.00h"
+          "2026-12-17",
+          "8.43h"
         ],
         [
-          "Margaret Seper",
+          "Ryan Harris",
           "144 Naperville",
-          "2026-12-16",
-          "8.65h"
+          "2026-12-17",
+          "8.57h"
+        ],
+        [
+          "Sasha Jones",
+          "1151 Roseville",
+          "2026-12-17",
+          "7.93h"
         ]
       ]
     },
@@ -1919,9 +1853,9 @@
     {
       "id": "payroll-penalty-pay",
       "title": "Penalty Pay",
-      "metric": 2,
+      "metric": 3,
       "metric_unit": "shops",
-      "description": "43 penalty event(s) (meal/rest breaks, predictability pay, etc.).",
+      "description": "44 penalty event(s) (meal/rest breaks, predictability pay, etc.).",
       "status": "attention",
       "columns": [
         "Employee",
@@ -2212,6 +2146,13 @@
           "0.00h"
         ],
         [
+          "Andrew Bell",
+          "Chicago - 840 W Armitage",
+          "2026-12-16",
+          "SCHEDULE PREMIUM - 14 DAYS",
+          "0.00h"
+        ],
+        [
           "Dante Barnes",
           "St. Louis",
           "2026-12-11",
@@ -2237,7 +2178,7 @@
     {
       "id": "payroll-approved-not-paid",
       "title": "Approved, Not Yet Paid",
-      "metric": 804,
+      "metric": 990,
       "metric_unit": "timecards",
       "description": "Hourly timecards approved but not yet marked Paid across 53 shop(s). Should reach 0 before payroll closes.",
       "status": "attention",
@@ -2303,6 +2244,12 @@
           "8.17h"
         ],
         [
+          "Johnathan Rhodes",
+          "1000 Pittsburgh",
+          "2026-12-17",
+          "9.00h"
+        ],
+        [
           "Kerrisa Johnson",
           "1000 Pittsburgh",
           "2026-12-11",
@@ -2343,6 +2290,12 @@
           "1000 Pittsburgh",
           "2026-12-15",
           "8.00h"
+        ],
+        [
+          "Nicholas Revier",
+          "1000 Pittsburgh",
+          "2026-12-17",
+          "8.02h"
         ],
         [
           "Christina Byrd",
@@ -2447,6 +2400,18 @@
           "8.55h"
         ],
         [
+          "Inessa Samusenko",
+          "1151 Roseville",
+          "2026-12-15",
+          "8.53h"
+        ],
+        [
+          "Inessa Samusenko",
+          "1151 Roseville",
+          "2026-12-16",
+          "8.53h"
+        ],
+        [
           "Sasha Jones",
           "1151 Roseville",
           "2026-12-11",
@@ -2465,6 +2430,12 @@
           "7.83h"
         ],
         [
+          "Sasha Jones",
+          "1151 Roseville",
+          "2026-12-16",
+          "7.98h"
+        ],
+        [
           "Taji-Mikal Mekki",
           "1151 Roseville",
           "2026-12-11",
@@ -2475,6 +2446,24 @@
           "1151 Roseville",
           "2026-12-12",
           "8.10h"
+        ],
+        [
+          "Taji-Mikal Mekki",
+          "1151 Roseville",
+          "2026-12-15",
+          "7.93h"
+        ],
+        [
+          "Taji-Mikal Mekki",
+          "1151 Roseville",
+          "2026-12-16",
+          "8.50h"
+        ],
+        [
+          "Taji-Mikal Mekki",
+          "1151 Roseville",
+          "2026-12-17",
+          "7.60h"
         ],
         [
           "Gabrielle",
@@ -2519,6 +2508,12 @@
           "8.08h"
         ],
         [
+          "Maxwell Webster",
+          "122 Lexington",
+          "2026-12-17",
+          "8.32h"
+        ],
+        [
           "Rex Walters",
           "122 Lexington",
           "2026-12-11",
@@ -2547,6 +2542,12 @@
           "122 Lexington",
           "2026-12-16",
           "8.20h"
+        ],
+        [
+          "Rex Walters",
+          "122 Lexington",
+          "2026-12-17",
+          "8.63h"
         ],
         [
           "Alicia Cavallaro",
@@ -2595,6 +2596,12 @@
           "1425 Basecamp",
           "2026-12-16",
           "9.42h"
+        ],
+        [
+          "Amad Karamo",
+          "1425 Basecamp",
+          "2026-12-17",
+          "8.40h"
         ],
         [
           "Dexter Clardy",
@@ -2699,6 +2706,12 @@
           "8.15h"
         ],
         [
+          "Margaret Seper",
+          "144 Naperville",
+          "2026-12-16",
+          "8.65h"
+        ],
+        [
           "Ryan Harris",
           "144 Naperville",
           "2026-12-11",
@@ -2733,6 +2746,12 @@
           "1805 Boulder",
           "2026-12-13",
           "7.42h"
+        ],
+        [
+          "Brian Redington",
+          "1805 Boulder",
+          "2026-12-16",
+          "8.00h"
         ],
         [
           "Parker Hill",
@@ -2867,6 +2886,18 @@
           "8.20h"
         ],
         [
+          "Kaylee",
+          "234 Bellevue Square",
+          "2026-12-15",
+          "8.13h"
+        ],
+        [
+          "Kaylee",
+          "234 Bellevue Square",
+          "2026-12-16",
+          "8.13h"
+        ],
+        [
           "Leng Tshua",
           "234 Bellevue Square",
           "2026-12-11",
@@ -2891,6 +2922,12 @@
           "8.57h"
         ],
         [
+          "Leng Tshua",
+          "234 Bellevue Square",
+          "2026-12-16",
+          "8.15h"
+        ],
+        [
           "Tianah Sanders",
           "234 Bellevue Square",
           "2026-12-12",
@@ -2901,6 +2938,18 @@
           "234 Bellevue Square",
           "2026-12-13",
           "5.38h"
+        ],
+        [
+          "Tianah Sanders",
+          "234 Bellevue Square",
+          "2026-12-15",
+          "8.18h"
+        ],
+        [
+          "Tianah Sanders",
+          "234 Bellevue Square",
+          "2026-12-16",
+          "8.12h"
         ],
         [
           "Ethan Silverman",
@@ -2999,6 +3048,24 @@
           "8.10h"
         ],
         [
+          "Amelia Wagner",
+          "333 Milwaukee",
+          "2026-12-15",
+          "8.07h"
+        ],
+        [
+          "Amelia Wagner",
+          "333 Milwaukee",
+          "2026-12-16",
+          "8.00h"
+        ],
+        [
+          "Amelia Wagner",
+          "333 Milwaukee",
+          "2026-12-17",
+          "8.00h"
+        ],
+        [
           "Ivory Turner",
           "333 Milwaukee",
           "2026-12-11",
@@ -3009,6 +3076,24 @@
           "333 Milwaukee",
           "2026-12-12",
           "9.50h"
+        ],
+        [
+          "Ivory Turner",
+          "333 Milwaukee",
+          "2026-12-13",
+          "8.90h"
+        ],
+        [
+          "Ivory Turner",
+          "333 Milwaukee",
+          "2026-12-16",
+          "9.87h"
+        ],
+        [
+          "Ivory Turner",
+          "333 Milwaukee",
+          "2026-12-17",
+          "10.33h"
         ],
         [
           "Oliver Roa",
@@ -3023,6 +3108,24 @@
           "8.20h"
         ],
         [
+          "Oliver Roa",
+          "333 Milwaukee",
+          "2026-12-13",
+          "7.43h"
+        ],
+        [
+          "Oliver Roa",
+          "333 Milwaukee",
+          "2026-12-14",
+          "8.18h"
+        ],
+        [
+          "Oliver Roa",
+          "333 Milwaukee",
+          "2026-12-15",
+          "8.17h"
+        ],
+        [
           "James Clay",
           "4000 New Orleans",
           "2026-12-13",
@@ -3033,6 +3136,12 @@
           "4000 New Orleans",
           "2026-12-14",
           "7.95h"
+        ],
+        [
+          "James Clay",
+          "4000 New Orleans",
+          "2026-12-15",
+          "7.03h"
         ],
         [
           "Meghan Rolfs",
@@ -3059,6 +3168,12 @@
           "8.25h"
         ],
         [
+          "Meghan Rolfs",
+          "4000 New Orleans",
+          "2026-12-15",
+          "8.30h"
+        ],
+        [
           "Elizabeth Staffiera",
           "4002 Columbus",
           "2026-12-11",
@@ -3080,6 +3195,12 @@
           "Elizabeth Staffiera",
           "4002 Columbus",
           "2026-12-16",
+          "8.20h"
+        ],
+        [
+          "Elizabeth Staffiera",
+          "4002 Columbus",
+          "2026-12-17",
           "8.20h"
         ],
         [
@@ -3107,6 +3228,12 @@
           "8.75h"
         ],
         [
+          "Larry Whitaker",
+          "4002 Columbus",
+          "2026-12-17",
+          "8.53h"
+        ],
+        [
           "Megan Piper",
           "4002 Columbus",
           "2026-12-11",
@@ -3129,6 +3256,12 @@
           "4002 Columbus",
           "2026-12-14",
           "8.53h"
+        ],
+        [
+          "Megan Piper",
+          "4002 Columbus",
+          "2026-12-17",
+          "8.35h"
         ],
         [
           "Thomas Golias",
@@ -3251,6 +3384,12 @@
           "8.13h"
         ],
         [
+          "Cameron Marshall",
+          "6910 Durham",
+          "2026-12-17",
+          "8.62h"
+        ],
+        [
           "Liza Lugo",
           "6910 Durham",
           "2026-12-11",
@@ -3273,6 +3412,12 @@
           "6910 Durham",
           "2026-12-16",
           "8.02h"
+        ],
+        [
+          "Liza Lugo",
+          "6910 Durham",
+          "2026-12-17",
+          "8.53h"
         ],
         [
           "Evan",
@@ -3345,6 +3490,18 @@
           "785 Naples",
           "2026-12-14",
           "8.50h"
+        ],
+        [
+          "Charles Montana",
+          "785 Naples",
+          "2026-12-16",
+          "8.80h"
+        ],
+        [
+          "Charles Montana",
+          "785 Naples",
+          "2026-12-17",
+          "9.87h"
         ],
         [
           "Ryan Naumovski",
@@ -3653,6 +3810,12 @@
           "8.78h"
         ],
         [
+          "Eric Garcia",
+          "Boston - 201 Newbury Street",
+          "2026-12-16",
+          "6.82h"
+        ],
+        [
           "Julie Dang",
           "Boston - 201 Newbury Street",
           "2026-12-11",
@@ -3669,6 +3832,18 @@
           "Boston - 201 Newbury Street",
           "2026-12-13",
           "8.65h"
+        ],
+        [
+          "Julie Dang",
+          "Boston - 201 Newbury Street",
+          "2026-12-16",
+          "8.45h"
+        ],
+        [
+          "Julie Dang",
+          "Boston - 201 Newbury Street",
+          "2026-12-17",
+          "8.48h"
         ],
         [
           "William Gardner",
@@ -3695,6 +3870,12 @@
           "6.83h"
         ],
         [
+          "William Gardner",
+          "Boston - 201 Newbury Street",
+          "2026-12-17",
+          "8.45h"
+        ],
+        [
           "William Hatton",
           "Boston - 201 Newbury Street",
           "2026-12-11",
@@ -3711,6 +3892,24 @@
           "Boston - 201 Newbury Street",
           "2026-12-15",
           "8.57h"
+        ],
+        [
+          "William Hatton",
+          "Boston - 201 Newbury Street",
+          "2026-12-16",
+          "8.72h"
+        ],
+        [
+          "William Hatton",
+          "Boston - 201 Newbury Street",
+          "2026-12-17",
+          "6.47h"
+        ],
+        [
+          "Andrew Swenson",
+          "Charleston",
+          "2026-12-17",
+          "7.92h"
         ],
         [
           "Ella Valentine",
@@ -3765,6 +3964,12 @@
           "Charleston",
           "2026-12-16",
           "8.03h"
+        ],
+        [
+          "Eric",
+          "Charleston",
+          "2026-12-17",
+          "8.73h"
         ],
         [
           "Jack Silva",
@@ -3827,6 +4032,12 @@
           "6.67h"
         ],
         [
+          "Lucas Samschick",
+          "Charleston",
+          "2026-12-17",
+          "6.68h"
+        ],
+        [
           "Madison Tadlock",
           "Charleston",
           "2026-12-12",
@@ -3855,6 +4066,12 @@
           "Charleston",
           "2026-12-16",
           "8.80h"
+        ],
+        [
+          "Madison Tadlock",
+          "Charleston",
+          "2026-12-17",
+          "9.07h"
         ],
         [
           "Molly Wilgus",
@@ -3926,7 +4143,19 @@
           "Andrew Bell",
           "Chicago - 840 W Armitage",
           "2026-12-16",
+          "0.00h"
+        ],
+        [
+          "Andrew Bell",
+          "Chicago - 840 W Armitage",
+          "2026-12-16",
           "8.02h"
+        ],
+        [
+          "Andrew Bell",
+          "Chicago - 840 W Armitage",
+          "2026-12-17",
+          "8.33h"
         ],
         [
           "Christian Loar",
@@ -4019,6 +4248,18 @@
           "7.35h"
         ],
         [
+          "Holden Tamblyn",
+          "Chicago - 840 W Armitage",
+          "2026-12-16",
+          "7.40h"
+        ],
+        [
+          "Holden Tamblyn",
+          "Chicago - 840 W Armitage",
+          "2026-12-17",
+          "8.33h"
+        ],
+        [
           "Jeffrey Spano",
           "Chicago - 840 W Armitage",
           "2026-12-11",
@@ -4109,6 +4350,18 @@
           "8.13h"
         ],
         [
+          "Alyssa Calfee",
+          "Cleveland - 251 Main Street",
+          "2026-12-16",
+          "8.20h"
+        ],
+        [
+          "Alyssa Calfee",
+          "Cleveland - 251 Main Street",
+          "2026-12-17",
+          "6.95h"
+        ],
+        [
           "Brenna Roberts",
           "Cleveland - 251 Main Street",
           "2026-12-11",
@@ -4133,6 +4386,12 @@
           "7.95h"
         ],
         [
+          "Brenna Roberts",
+          "Cleveland - 251 Main Street",
+          "2026-12-16",
+          "8.33h"
+        ],
+        [
           "Emily Halloway",
           "Cleveland - 251 Main Street",
           "2026-12-11",
@@ -4149,6 +4408,12 @@
           "Cleveland - 251 Main Street",
           "2026-12-15",
           "8.25h"
+        ],
+        [
+          "Emily Halloway",
+          "Cleveland - 251 Main Street",
+          "2026-12-17",
+          "8.30h"
         ],
         [
           "Michael",
@@ -4175,10 +4440,28 @@
           "8.50h"
         ],
         [
+          "Michael",
+          "Cleveland - 251 Main Street",
+          "2026-12-16",
+          "8.57h"
+        ],
+        [
+          "Michael",
+          "Cleveland - 251 Main Street",
+          "2026-12-17",
+          "8.67h"
+        ],
+        [
           "Andrew Le",
           "DC - 3101 M St",
           "2026-12-12",
           "7.60h"
+        ],
+        [
+          "Andrew Le",
+          "DC - 3101 M St",
+          "2026-12-13",
+          "7.90h"
         ],
         [
           "Bryce",
@@ -4199,6 +4482,12 @@
           "8.35h"
         ],
         [
+          "Nour-Eddine Seidnaly",
+          "DC - 3101 M St",
+          "2026-12-13",
+          "8.37h"
+        ],
+        [
           "Yotwarit Kornwoodtikun",
           "DC - 3101 M St",
           "2026-12-11",
@@ -4209,6 +4498,12 @@
           "DC - 3101 M St",
           "2026-12-12",
           "8.23h"
+        ],
+        [
+          "Yotwarit Kornwoodtikun",
+          "DC - 3101 M St",
+          "2026-12-13",
+          "8.40h"
         ],
         [
           "Aaron Flores",
@@ -4241,6 +4536,24 @@
           "8.22h"
         ],
         [
+          "Cole Graham",
+          "Dallas - 3699 McKinney",
+          "2026-12-15",
+          "8.23h"
+        ],
+        [
+          "Cole Graham",
+          "Dallas - 3699 McKinney",
+          "2026-12-16",
+          "8.32h"
+        ],
+        [
+          "Danniella Arishaba",
+          "Dallas - 3699 McKinney",
+          "2026-12-15",
+          "8.08h"
+        ],
+        [
           "Dawson Plott",
           "Dallas - 3699 McKinney",
           "2026-12-11",
@@ -4251,6 +4564,12 @@
           "Dallas - 3699 McKinney",
           "2026-12-14",
           "8.20h"
+        ],
+        [
+          "Dawson Plott",
+          "Dallas - 3699 McKinney",
+          "2026-12-15",
+          "8.07h"
         ],
         [
           "James Robinson",
@@ -4275,6 +4594,12 @@
           "Dallas - 3699 McKinney",
           "2026-12-14",
           "7.02h"
+        ],
+        [
+          "James Robinson",
+          "Dallas - 3699 McKinney",
+          "2026-12-16",
+          "8.17h"
         ],
         [
           "Kweshaan Thomas",
@@ -4323,6 +4648,12 @@
           "Dedham",
           "2026-12-15",
           "8.37h"
+        ],
+        [
+          "Andrew Kim",
+          "Dedham",
+          "2026-12-16",
+          "8.30h"
         ],
         [
           "Cameron Merenda",
@@ -4379,6 +4710,12 @@
           "7.17h"
         ],
         [
+          "Cooper Betancourt",
+          "Dedham",
+          "2026-12-16",
+          "8.30h"
+        ],
+        [
           "Dillon Stanas",
           "Dedham",
           "2026-12-11",
@@ -4427,6 +4764,12 @@
           "8.35h"
         ],
         [
+          "Jason Schaaf",
+          "Dedham",
+          "2026-12-16",
+          "8.30h"
+        ],
+        [
           "Silvio Wong",
           "Dedham",
           "2026-12-14",
@@ -4437,6 +4780,12 @@
           "Dedham",
           "2026-12-15",
           "8.32h"
+        ],
+        [
+          "Silvio Wong",
+          "Dedham",
+          "2026-12-16",
+          "8.40h"
         ],
         [
           "Alex Cichy",
@@ -4455,6 +4804,12 @@
           "Denver - 2800 E 2nd Ave",
           "2026-12-15",
           "8.43h"
+        ],
+        [
+          "Alex Cichy",
+          "Denver - 2800 E 2nd Ave",
+          "2026-12-16",
+          "7.68h"
         ],
         [
           "Antonio Castaneda Gonzalez",
@@ -4529,6 +4884,12 @@
           "8.22h"
         ],
         [
+          "Nasya Ramirez",
+          "Denver - 2800 E 2nd Ave",
+          "2026-12-16",
+          "8.12h"
+        ],
+        [
           "Parker Hill",
           "Denver - 2800 E 2nd Ave",
           "2026-12-12",
@@ -4539,6 +4900,12 @@
           "Denver - 2800 E 2nd Ave",
           "2026-12-13",
           "8.95h"
+        ],
+        [
+          "Parker Hill",
+          "Denver - 2800 E 2nd Ave",
+          "2026-12-16",
+          "8.10h"
         ],
         [
           "Michael Gornall",
@@ -4577,6 +4944,12 @@
           "7.77h"
         ],
         [
+          "Alexander Tichy",
+          "Fort Lauderdale - 1016 E",
+          "2026-12-16",
+          "7.80h"
+        ],
+        [
           "Bryan Appleby",
           "Fort Lauderdale - 1016 E",
           "2026-12-11",
@@ -4601,6 +4974,12 @@
           "8.17h"
         ],
         [
+          "Bryan Appleby",
+          "Fort Lauderdale - 1016 E",
+          "2026-12-17",
+          "7.43h"
+        ],
+        [
           "Ceara McKegney",
           "Fort Lauderdale - 1016 E",
           "2026-12-14",
@@ -4619,6 +4998,12 @@
           "8.10h"
         ],
         [
+          "Ceara McKegney",
+          "Fort Lauderdale - 1016 E",
+          "2026-12-16",
+          "7.55h"
+        ],
+        [
           "Cody Crites",
           "Fort Lauderdale - 1016 E",
           "2026-12-11",
@@ -4635,6 +5020,18 @@
           "Fort Lauderdale - 1016 E",
           "2026-12-15",
           "8.08h"
+        ],
+        [
+          "Cody Crites",
+          "Fort Lauderdale - 1016 E",
+          "2026-12-16",
+          "8.10h"
+        ],
+        [
+          "Cody Crites",
+          "Fort Lauderdale - 1016 E",
+          "2026-12-17",
+          "7.38h"
         ],
         [
           "Liss Llerena",
@@ -4709,6 +5106,18 @@
           "7.45h"
         ],
         [
+          "Roxana Artiles",
+          "Fort Lauderdale - 1016 E",
+          "2026-12-16",
+          "7.67h"
+        ],
+        [
+          "Roxana Artiles",
+          "Fort Lauderdale - 1016 E",
+          "2026-12-17",
+          "8.10h"
+        ],
+        [
           "Sophia Behar",
           "Fort Lauderdale - 1016 E",
           "2026-12-12",
@@ -4719,6 +5128,18 @@
           "Fort Lauderdale - 1016 E",
           "2026-12-15",
           "8.02h"
+        ],
+        [
+          "Sophia Behar",
+          "Fort Lauderdale - 1016 E",
+          "2026-12-16",
+          "3.12h"
+        ],
+        [
+          "Sophia Behar",
+          "Fort Lauderdale - 1016 E",
+          "2026-12-17",
+          "4.15h"
         ],
         [
           "farhan Khandaker",
@@ -4743,6 +5164,18 @@
           "Fort Lauderdale - 1016 E",
           "2026-12-15",
           "7.72h"
+        ],
+        [
+          "farhan Khandaker",
+          "Fort Lauderdale - 1016 E",
+          "2026-12-16",
+          "8.05h"
+        ],
+        [
+          "farhan Khandaker",
+          "Fort Lauderdale - 1016 E",
+          "2026-12-17",
+          "4.85h"
         ],
         [
           "Daniel Daubenmier",
@@ -4823,10 +5256,22 @@
           "8.00h"
         ],
         [
+          "Michael Gornall",
+          "Greenhills - 2126 Abbot Martin",
+          "2026-12-17",
+          "7.93h"
+        ],
+        [
           "Samantha Washington",
           "Greenhills - 2126 Abbot Martin",
           "2026-12-11",
           "7.28h"
+        ],
+        [
+          "Samantha Washington",
+          "Greenhills - 2126 Abbot Martin",
+          "2026-12-17",
+          "8.12h"
         ],
         [
           "Tyler Sibley",
@@ -4925,6 +5370,12 @@
           "9.08h"
         ],
         [
+          "Aaron Frazier",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "7.25h"
+        ],
+        [
           "Aaron Pedler",
           "HQ - Warehouse",
           "2026-12-11",
@@ -4949,6 +5400,12 @@
           "9.00h"
         ],
         [
+          "Aaron Pedler",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "8.97h"
+        ],
+        [
           "Alexander Bradley-Knoll",
           "HQ - Warehouse",
           "2026-12-13",
@@ -4971,6 +5428,12 @@
           "HQ - Warehouse",
           "2026-12-16",
           "8.83h"
+        ],
+        [
+          "Alexander Bradley-Knoll",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "8.87h"
         ],
         [
           "April",
@@ -5013,6 +5476,12 @@
           "HQ - Warehouse",
           "2026-12-16",
           "9.03h"
+        ],
+        [
+          "Billy Bates",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "8.95h"
         ],
         [
           "Brennan Lakatos",
@@ -5063,6 +5532,12 @@
           "9.00h"
         ],
         [
+          "Caleb Sebring",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "8.97h"
+        ],
+        [
           "Darien Kenny",
           "HQ - Warehouse",
           "2026-12-11",
@@ -5085,6 +5560,12 @@
           "HQ - Warehouse",
           "2026-12-16",
           "9.08h"
+        ],
+        [
+          "Darien Kenny",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "9.15h"
         ],
         [
           "Demetrius Sanders",
@@ -5111,6 +5592,12 @@
           "8.00h"
         ],
         [
+          "Demetrius Sanders",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "7.93h"
+        ],
+        [
           "Devin",
           "HQ - Warehouse",
           "2026-12-14",
@@ -5129,6 +5616,12 @@
           "9.07h"
         ],
         [
+          "Devin",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "8.90h"
+        ],
+        [
           "Dominique Mckenney",
           "HQ - Warehouse",
           "2026-12-14",
@@ -5145,6 +5638,12 @@
           "HQ - Warehouse",
           "2026-12-16",
           "9.17h"
+        ],
+        [
+          "Dominique Mckenney",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "8.97h"
         ],
         [
           "Dustin Nguyen",
@@ -5195,6 +5694,12 @@
           "9.10h"
         ],
         [
+          "Dylan Rodriguez",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "9.02h"
+        ],
+        [
           "Emanuel Williams",
           "HQ - Warehouse",
           "2026-12-11",
@@ -5225,6 +5730,12 @@
           "9.03h"
         ],
         [
+          "Emanuel Williams",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "8.95h"
+        ],
+        [
           "Emily Webb",
           "HQ - Warehouse",
           "2026-12-11",
@@ -5249,10 +5760,22 @@
           "9.00h"
         ],
         [
+          "Emily Webb",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "8.95h"
+        ],
+        [
           "Ethan Morga",
           "HQ - Warehouse",
           "2026-12-11",
           "6.90h"
+        ],
+        [
+          "Ethan Morga",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "8.97h"
         ],
         [
           "Heather Sexton",
@@ -5279,6 +5802,12 @@
           "10.13h"
         ],
         [
+          "Heather Sexton",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "8.17h"
+        ],
+        [
           "Holley Berky",
           "HQ - Warehouse",
           "2026-12-11",
@@ -5301,6 +5830,12 @@
           "HQ - Warehouse",
           "2026-12-16",
           "8.85h"
+        ],
+        [
+          "Holley Berky",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "8.82h"
         ],
         [
           "Ivan Steinhoff-Arnot",
@@ -5327,6 +5862,12 @@
           "9.60h"
         ],
         [
+          "Ivan Steinhoff-Arnot",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "9.65h"
+        ],
+        [
           "Jeremy McMullen",
           "HQ - Warehouse",
           "2026-12-11",
@@ -5351,6 +5892,12 @@
           "6.38h"
         ],
         [
+          "Jeremy McMullen",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "10.53h"
+        ],
+        [
           "Jerome Wilson",
           "HQ - Warehouse",
           "2026-12-13",
@@ -5366,6 +5913,12 @@
           "Jerome Wilson",
           "HQ - Warehouse",
           "2026-12-16",
+          "8.85h"
+        ],
+        [
+          "Jerome Wilson",
+          "HQ - Warehouse",
+          "2026-12-17",
           "8.85h"
         ],
         [
@@ -5393,6 +5946,12 @@
           "8.68h"
         ],
         [
+          "Jerry Ramos",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "8.68h"
+        ],
+        [
           "Jody Twichell",
           "HQ - Warehouse",
           "2026-12-11",
@@ -5417,6 +5976,12 @@
           "9.28h"
         ],
         [
+          "Jody Twichell",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "9.22h"
+        ],
+        [
           "Jonathan Hamm",
           "HQ - Warehouse",
           "2026-12-11",
@@ -5433,6 +5998,12 @@
           "HQ - Warehouse",
           "2026-12-15",
           "8.80h"
+        ],
+        [
+          "Jonathan Hamm",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "6.37h"
         ],
         [
           "Kiarah Harris",
@@ -5483,6 +6054,12 @@
           "9.00h"
         ],
         [
+          "Kira Robbins",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "2.87h"
+        ],
+        [
           "Kristy Misitano",
           "HQ - Warehouse",
           "2026-12-13",
@@ -5505,6 +6082,12 @@
           "HQ - Warehouse",
           "2026-12-16",
           "9.30h"
+        ],
+        [
+          "Kristy Misitano",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "8.97h"
         ],
         [
           "Lisa Johnson",
@@ -5531,6 +6114,12 @@
           "9.07h"
         ],
         [
+          "Lisa Johnson",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "9.02h"
+        ],
+        [
           "Lisa Stahl",
           "HQ - Warehouse",
           "2026-12-11",
@@ -5541,6 +6130,12 @@
           "HQ - Warehouse",
           "2026-12-15",
           "8.72h"
+        ],
+        [
+          "Lisa Stahl",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "8.62h"
         ],
         [
           "Mario Aguirre",
@@ -5567,6 +6162,12 @@
           "9.32h"
         ],
         [
+          "Mario Aguirre",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "9.50h"
+        ],
+        [
           "Melanie Pawlak",
           "HQ - Warehouse",
           "2026-12-11",
@@ -5588,6 +6189,12 @@
           "Melanie Pawlak",
           "HQ - Warehouse",
           "2026-12-16",
+          "9.00h"
+        ],
+        [
+          "Melanie Pawlak",
+          "HQ - Warehouse",
+          "2026-12-17",
           "9.00h"
         ],
         [
@@ -5615,6 +6222,12 @@
           "9.27h"
         ],
         [
+          "Michael",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "9.10h"
+        ],
+        [
           "Molly Meisner",
           "HQ - Warehouse",
           "2026-12-11",
@@ -5639,6 +6252,12 @@
           "9.22h"
         ],
         [
+          "Molly Meisner",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "9.53h"
+        ],
+        [
           "Nikki",
           "HQ - Warehouse",
           "2026-12-11",
@@ -5657,6 +6276,12 @@
           "8.03h"
         ],
         [
+          "Nikki",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "7.87h"
+        ],
+        [
           "Noor Rammuny",
           "HQ - Warehouse",
           "2026-12-14",
@@ -5673,6 +6298,12 @@
           "HQ - Warehouse",
           "2026-12-16",
           "9.05h"
+        ],
+        [
+          "Noor Rammuny",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "9.25h"
         ],
         [
           "Paul Gutierrez",
@@ -5699,6 +6330,12 @@
           "8.83h"
         ],
         [
+          "Paul Gutierrez",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "8.90h"
+        ],
+        [
           "Robert",
           "HQ - Warehouse",
           "2026-12-11",
@@ -5723,6 +6360,12 @@
           "10.50h"
         ],
         [
+          "Robert",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "10.48h"
+        ],
+        [
           "Ryan Kershner",
           "HQ - Warehouse",
           "2026-12-13",
@@ -5739,6 +6382,12 @@
           "HQ - Warehouse",
           "2026-12-16",
           "9.05h"
+        ],
+        [
+          "Ryan Kershner",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "9.00h"
         ],
         [
           "Sadie MacDougall",
@@ -5765,6 +6414,12 @@
           "9.00h"
         ],
         [
+          "Sadie MacDougall",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "9.02h"
+        ],
+        [
           "Samuel Rose",
           "HQ - Warehouse",
           "2026-12-11",
@@ -5787,6 +6442,12 @@
           "HQ - Warehouse",
           "2026-12-16",
           "9.27h"
+        ],
+        [
+          "Samuel Rose",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "9.25h"
         ],
         [
           "Sean Parvin",
@@ -5813,6 +6474,12 @@
           "8.80h"
         ],
         [
+          "Sean Parvin",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "9.02h"
+        ],
+        [
           "Skylar Logsdon",
           "HQ - Warehouse",
           "2026-12-11",
@@ -5837,6 +6504,12 @@
           "8.88h"
         ],
         [
+          "Skylar Logsdon",
+          "HQ - Warehouse",
+          "2026-12-17",
+          "8.83h"
+        ],
+        [
           "Tamara Stalter",
           "HQ - Warehouse",
           "2026-12-13",
@@ -5858,6 +6531,12 @@
           "Tamara Stalter",
           "HQ - Warehouse",
           "2026-12-16",
+          "9.02h"
+        ],
+        [
+          "Tamara Stalter",
+          "HQ - Warehouse",
+          "2026-12-17",
           "9.02h"
         ],
         [
@@ -5885,6 +6564,18 @@
           "6.25h"
         ],
         [
+          "Natalie Brown",
+          "HQ-Non-Kiosk",
+          "2026-12-15",
+          "7.87h"
+        ],
+        [
+          "Natalie Brown",
+          "HQ-Non-Kiosk",
+          "2026-12-16",
+          "8.05h"
+        ],
+        [
           "Shelly Postyeni",
           "HQ-Non-Kiosk",
           "2026-12-11",
@@ -5895,6 +6586,24 @@
           "HQ-Non-Kiosk",
           "2026-12-14",
           "7.90h"
+        ],
+        [
+          "Shelly Postyeni",
+          "HQ-Non-Kiosk",
+          "2026-12-15",
+          "8.57h"
+        ],
+        [
+          "Shelly Postyeni",
+          "HQ-Non-Kiosk",
+          "2026-12-16",
+          "8.77h"
+        ],
+        [
+          "Shelly Postyeni",
+          "HQ-Non-Kiosk",
+          "2026-12-17",
+          "7.42h"
         ],
         [
           "Andrew Reed",
@@ -5921,10 +6630,34 @@
           "4.13h"
         ],
         [
+          "Andrew Reed",
+          "Houston - 888 Westheimer",
+          "2026-12-16",
+          "8.00h"
+        ],
+        [
           "Aunhale Tastad",
           "Houston - 888 Westheimer",
           "2026-12-12",
           "8.32h"
+        ],
+        [
+          "Aunhale Tastad",
+          "Houston - 888 Westheimer",
+          "2026-12-16",
+          "4.83h"
+        ],
+        [
+          "Elliot Gallon",
+          "Houston - 888 Westheimer",
+          "2026-12-15",
+          "8.00h"
+        ],
+        [
+          "Elliot Gallon",
+          "Houston - 888 Westheimer",
+          "2026-12-16",
+          "8.02h"
         ],
         [
           "Christian Bussman",
@@ -6047,6 +6780,12 @@
           "8.45h"
         ],
         [
+          "Cade Snider",
+          "Kansas City - 321 Nichols Rd",
+          "2026-12-16",
+          "8.05h"
+        ],
+        [
           "Charles Wolff",
           "Kansas City - 321 Nichols Rd",
           "2026-12-11",
@@ -6057,6 +6796,18 @@
           "Kansas City - 321 Nichols Rd",
           "2026-12-12",
           "8.30h"
+        ],
+        [
+          "Charles Wolff",
+          "Kansas City - 321 Nichols Rd",
+          "2026-12-15",
+          "8.18h"
+        ],
+        [
+          "Charles Wolff",
+          "Kansas City - 321 Nichols Rd",
+          "2026-12-16",
+          "8.13h"
         ],
         [
           "Stephen Kent",
@@ -6077,6 +6828,18 @@
           "8.17h"
         ],
         [
+          "Stephen Kent",
+          "Kansas City - 321 Nichols Rd",
+          "2026-12-15",
+          "8.32h"
+        ],
+        [
+          "Stephen Kent",
+          "Kansas City - 321 Nichols Rd",
+          "2026-12-16",
+          "8.38h"
+        ],
+        [
           "Brendan Muldoon",
           "La Jolla - 7857 Girard Ave",
           "2026-12-11",
@@ -6093,6 +6856,18 @@
           "La Jolla - 7857 Girard Ave",
           "2026-12-15",
           "7.88h"
+        ],
+        [
+          "Brendan Muldoon",
+          "La Jolla - 7857 Girard Ave",
+          "2026-12-16",
+          "7.72h"
+        ],
+        [
+          "Brendan Muldoon",
+          "La Jolla - 7857 Girard Ave",
+          "2026-12-17",
+          "7.72h"
         ],
         [
           "Casey Sandoval",
@@ -6117,6 +6892,18 @@
           "La Jolla - 7857 Girard Ave",
           "2026-12-14",
           "7.78h"
+        ],
+        [
+          "Casey Sandoval",
+          "La Jolla - 7857 Girard Ave",
+          "2026-12-16",
+          "7.97h"
+        ],
+        [
+          "Casey Sandoval",
+          "La Jolla - 7857 Girard Ave",
+          "2026-12-17",
+          "7.67h"
         ],
         [
           "Kayla Hackney",
@@ -6153,6 +6940,12 @@
           "La Jolla - 7857 Girard Ave",
           "2026-12-14",
           "5.05h"
+        ],
+        [
+          "Maximilian Pinto",
+          "La Jolla - 7857 Girard Ave",
+          "2026-12-16",
+          "4.98h"
         ],
         [
           "Christina Byrd",
@@ -6293,6 +7086,12 @@
           "7.82h"
         ],
         [
+          "Ashley Hayes",
+          "Nashville - 5th + Broadway",
+          "2026-12-17",
+          "8.13h"
+        ],
+        [
           "Jeffrey Harrell",
           "Nashville - 5th + Broadway",
           "2026-12-12",
@@ -6317,6 +7116,12 @@
           "8.15h"
         ],
         [
+          "Jeffrey Harrell",
+          "Nashville - 5th + Broadway",
+          "2026-12-17",
+          "8.07h"
+        ],
+        [
           "Samantha Washington",
           "Nashville - 5th + Broadway",
           "2026-12-13",
@@ -6339,6 +7144,12 @@
           "Nashville - 5th + Broadway",
           "2026-12-16",
           "8.00h"
+        ],
+        [
+          "Tyler Sibley",
+          "Nashville - 5th + Broadway",
+          "2026-12-17",
+          "8.30h"
         ],
         [
           "Jacob Padilla",
@@ -6449,6 +7260,12 @@
           "8.08h"
         ],
         [
+          "Amber Harvey",
+          "New York - Flatiron",
+          "2026-12-17",
+          "8.17h"
+        ],
+        [
           "Davids Rozitis",
           "New York - Flatiron",
           "2026-12-14",
@@ -6495,6 +7312,12 @@
           "New York - Flatiron",
           "2026-12-16",
           "6.42h"
+        ],
+        [
+          "Ian Adams",
+          "New York - Flatiron",
+          "2026-12-17",
+          "8.17h"
         ],
         [
           "Tyquan Jefferson",
@@ -6683,6 +7506,18 @@
           "4.00h"
         ],
         [
+          "Cameron Randall",
+          "Salt Lake City - 50 E Main St. N",
+          "2026-12-16",
+          "8.33h"
+        ],
+        [
+          "Cameron Randall",
+          "Salt Lake City - 50 E Main St. N",
+          "2026-12-17",
+          "4.03h"
+        ],
+        [
           "Charlie Shaffer",
           "Salt Lake City - 50 E Main St. N",
           "2026-12-11",
@@ -6713,10 +7548,28 @@
           "8.58h"
         ],
         [
+          "Jeffrey Rollins",
+          "Salt Lake City - 50 E Main St. N",
+          "2026-12-16",
+          "8.92h"
+        ],
+        [
           "Naomi Gilmore",
           "Salt Lake City - 50 E Main St. N",
           "2026-12-15",
           "8.18h"
+        ],
+        [
+          "Naomi Gilmore",
+          "Salt Lake City - 50 E Main St. N",
+          "2026-12-16",
+          "8.45h"
+        ],
+        [
+          "Naomi Gilmore",
+          "Salt Lake City - 50 E Main St. N",
+          "2026-12-17",
+          "8.30h"
         ],
         [
           "Nicholas Compton",
@@ -6729,6 +7582,12 @@
           "Salt Lake City - 50 E Main St. N",
           "2026-12-14",
           "5.20h"
+        ],
+        [
+          "Nicholas Compton",
+          "Salt Lake City - 50 E Main St. N",
+          "2026-12-16",
+          "5.52h"
         ],
         [
           "Val Simanca Delgado",
@@ -6755,6 +7614,60 @@
           "4.17h"
         ],
         [
+          "Andrew Smith",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-12",
+          "8.17h"
+        ],
+        [
+          "Gloria Alexander",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-12",
+          "10.27h"
+        ],
+        [
+          "Gloria Alexander",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-13",
+          "1.02h"
+        ],
+        [
+          "Gloria Alexander",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-14",
+          "10.50h"
+        ],
+        [
+          "Gloria Alexander",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-15",
+          "10.35h"
+        ],
+        [
+          "Gloria Alexander",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-17",
+          "9.77h"
+        ],
+        [
+          "Hansi",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-12",
+          "8.07h"
+        ],
+        [
+          "Hansi",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-13",
+          "8.97h"
+        ],
+        [
+          "John Khano",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-13",
+          "7.73h"
+        ],
+        [
           "Jules",
           "Scottsdale - Scottsdale Quarte",
           "2026-12-11",
@@ -6773,10 +7686,52 @@
           "1.00h"
         ],
         [
+          "Jules",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-15",
+          "7.90h"
+        ],
+        [
+          "Jules",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-16",
+          "8.03h"
+        ],
+        [
           "Marco Galindo",
           "Scottsdale - Scottsdale Quarte",
           "2026-12-11",
           "8.17h"
+        ],
+        [
+          "Marco Galindo",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-13",
+          "7.55h"
+        ],
+        [
+          "Marco Galindo",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-14",
+          "8.05h"
+        ],
+        [
+          "Marco Galindo",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-15",
+          "8.13h"
+        ],
+        [
+          "Marco Galindo",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-16",
+          "8.25h"
+        ],
+        [
+          "Marco Galindo",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-17",
+          "8.03h"
         ],
         [
           "Ryland Sanders",
@@ -6785,10 +7740,46 @@
           "1.12h"
         ],
         [
+          "Ryland Sanders",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-16",
+          "8.52h"
+        ],
+        [
+          "Ryland Sanders",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-17",
+          "9.02h"
+        ],
+        [
           "William Green",
           "Scottsdale - Scottsdale Quarte",
           "2026-12-11",
           "8.97h"
+        ],
+        [
+          "William Green",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-13",
+          "7.53h"
+        ],
+        [
+          "William Green",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-14",
+          "8.42h"
+        ],
+        [
+          "William Green",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-15",
+          "9.57h"
+        ],
+        [
+          "William Green",
+          "Scottsdale - Scottsdale Quarte",
+          "2026-12-16",
+          "10.50h"
         ],
         [
           "Dante Barnes",
@@ -6941,6 +7932,18 @@
           "6.90h"
         ],
         [
+          "Abraham Boyd",
+          "Walnut Creek - 147 Broadway",
+          "2026-12-16",
+          "7.72h"
+        ],
+        [
+          "Abraham Boyd",
+          "Walnut Creek - 147 Broadway",
+          "2026-12-17",
+          "7.83h"
+        ],
+        [
           "Elbert Wiltz",
           "Walnut Creek - 147 Broadway",
           "2026-12-11",
@@ -6963,6 +7966,12 @@
           "Walnut Creek - 147 Broadway",
           "2026-12-15",
           "7.88h"
+        ],
+        [
+          "Elbert Wiltz",
+          "Walnut Creek - 147 Broadway",
+          "2026-12-17",
+          "7.82h"
         ],
         [
           "Jeremy Raymer",
@@ -6989,6 +7998,12 @@
           "7.60h"
         ],
         [
+          "Jeremy Raymer",
+          "Walnut Creek - 147 Broadway",
+          "2026-12-16",
+          "7.95h"
+        ],
+        [
           "Christian Somma",
           "Westport - 72 Main St",
           "2026-12-11",
@@ -7005,6 +8020,18 @@
           "Westport - 72 Main St",
           "2026-12-13",
           "8.22h"
+        ],
+        [
+          "Christian Somma",
+          "Westport - 72 Main St",
+          "2026-12-15",
+          "7.93h"
+        ],
+        [
+          "Christian Somma",
+          "Westport - 72 Main St",
+          "2026-12-16",
+          "8.27h"
         ],
         [
           "Ethan Platt",
@@ -7025,6 +8052,12 @@
           "8.15h"
         ],
         [
+          "Ethan Platt",
+          "Westport - 72 Main St",
+          "2026-12-15",
+          "5.85h"
+        ],
+        [
           "Jake Friedland",
           "Westport - 72 Main St",
           "2026-12-12",
@@ -7035,6 +8068,12 @@
           "Westport - 72 Main St",
           "2026-12-14",
           "7.53h"
+        ],
+        [
+          "Jake Friedland",
+          "Westport - 72 Main St",
+          "2026-12-16",
+          "8.17h"
         ],
         [
           "Matthew Reilly",
@@ -7055,6 +8094,12 @@
           "8.20h"
         ],
         [
+          "Matthew Reilly",
+          "Westport - 72 Main St",
+          "2026-12-16",
+          "8.20h"
+        ],
+        [
           "Samuel Adams",
           "Westport - 72 Main St",
           "2026-12-11",
@@ -7071,6 +8116,18 @@
           "Westport - 72 Main St",
           "2026-12-14",
           "8.30h"
+        ],
+        [
+          "Samuel Adams",
+          "Westport - 72 Main St",
+          "2026-12-15",
+          "8.32h"
+        ],
+        [
+          "Samuel Adams",
+          "Westport - 72 Main St",
+          "2026-12-16",
+          "7.65h"
         ]
       ]
     }
