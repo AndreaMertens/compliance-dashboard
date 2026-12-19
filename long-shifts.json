@@ -2,7 +2,7 @@
   "meta": {
     "title": "Long Shift Penalties",
     "subtitle": "Pay period Dec 11 \u2013 Dec 28, 2026",
-    "summary_line": "9 flagged shifts across 5 shops \u2014 9 OT, 1 over 11 hrs",
+    "summary_line": "12 flagged shifts across 7 shops \u2014 12 OT, 2 over 11 hrs",
     "last_refreshed_display": "Data through Wed Dec 23, 2026",
     "back_label": "Dashboard",
     "back_url": "index.html"
@@ -18,6 +18,22 @@
   ],
   "groups": [
     {
+      "shop": "17250 Omaha",
+      "manager": "Christian Van Dam",
+      "count": 1,
+      "rows": [
+        [
+          "Christian Van Dam",
+          "Fri Dec 11",
+          "8:38 AM",
+          "7:33 PM",
+          "10.92",
+          "42.38 (OT)",
+          "OT"
+        ]
+      ]
+    },
+    {
       "shop": "333 Milwaukee",
       "manager": "Tia Reeves",
       "count": 1,
@@ -28,7 +44,23 @@
           "8:35 AM",
           "6:55 PM",
           "10.33",
-          "48.22 (OT)",
+          "57.40 (OT)",
+          "OT"
+        ]
+      ]
+    },
+    {
+      "shop": "696 Lynnfield",
+      "manager": "Mike LeGree",
+      "count": 1,
+      "rows": [
+        [
+          "Marian Claure arias",
+          "Thu Dec 17",
+          "8:26 AM",
+          "6:40 PM",
+          "10.23",
+          "49.26 (OT)",
           "OT"
         ]
       ]
@@ -69,7 +101,7 @@
           "8:22 AM",
           "6:42 PM",
           "10.33",
-          "49.47 (OT)",
+          "57.85 (OT)",
           "OT"
         ]
       ]
@@ -77,8 +109,17 @@
     {
       "shop": "Scottsdale - Scottsdale Quarte",
       "manager": "Matt Russell",
-      "count": 4,
+      "count": 5,
       "rows": [
+        [
+          "William Green",
+          "Thu Dec 17",
+          "9:24 AM",
+          "12:19 AM",
+          "14.92",
+          "59.91 (OT)",
+          "OT \u00b7 Over 11"
+        ],
         [
           "Gloria Alexander",
           "Mon Dec 14",
@@ -128,7 +169,7 @@
           "9:00 AM",
           "8:06 PM",
           "11.10",
-          "53.56 (OT)",
+          "61.74 (OT)",
           "OT \u00b7 Over 11"
         ]
       ]
