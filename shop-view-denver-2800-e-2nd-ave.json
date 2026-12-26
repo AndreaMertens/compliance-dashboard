@@ -2,10 +2,10 @@
   "meta": {
     "title": "Denver - 2800 E 2nd Ave",
     "subtitle": "Manager view",
-    "summary_line": "5 flags this week",
+    "summary_line": "4 flags this week",
     "back_label": "Dashboard",
     "back_url": "index.html",
-    "total_flags": 5
+    "total_flags": 4
   },
   "tiles": [
     {
@@ -21,35 +21,21 @@
       ],
       "rows": [
         [
-          "2026-12-02",
-          "Parker Hill",
-          "10:00 AM",
-          "10:49 AM",
-          "49"
-        ],
-        [
-          "2026-12-02",
-          "Parker Hill",
-          "10:00 AM",
-          "10:49 AM",
-          "49"
-        ],
-        [
-          "2026-12-02",
+          "2026-12-14",
           "Nasya Ramirez",
-          "10:00 AM",
-          "10:15 AM",
-          "15"
+          "11:00 AM",
+          "11:26 AM",
+          "26"
         ],
         [
-          "2026-12-04",
-          "Alex Cichy",
+          "2026-12-20",
+          "D'Angelo Rivas",
           "12:00 PM",
-          "1:09 PM",
-          "69"
+          "4:00 PM",
+          "240"
         ]
       ],
-      "count": 4
+      "count": 2
     },
     {
       "id": "long-shifts",
@@ -64,18 +50,8 @@
         "Weekly",
         "Triggered"
       ],
-      "rows": [
-        [
-          "Antonio Castaneda Gonzalez",
-          "Fri Dec 4",
-          "9:53 AM",
-          "8:10 PM",
-          "10.28",
-          "97.90 (OT)",
-          "OT"
-        ]
-      ],
-      "count": 1
+      "rows": [],
+      "count": 0
     },
     {
       "id": "short-shifts",
@@ -88,8 +64,16 @@
         "End",
         "Hours"
       ],
-      "rows": [],
-      "count": 0
+      "rows": [
+        [
+          "Antonio Castaneda Gonzalez",
+          "Sat Dec 26",
+          "10:38 AM",
+          "10:39 AM",
+          "0.02"
+        ]
+      ],
+      "count": 1
     },
     {
       "id": "over-40-vacation",
@@ -102,8 +86,16 @@
         "Total",
         "Overage"
       ],
-      "rows": [],
-      "count": 0
+      "rows": [
+        [
+          "D'Angelo Rivas",
+          "28.44",
+          "15.00",
+          "43.44",
+          "+3.44"
+        ]
+      ],
+      "count": 1
     },
     {
       "id": "unapproved-timecards",

@@ -2,10 +2,10 @@
   "meta": {
     "title": "7875 Cincinnati",
     "subtitle": "Manager view",
-    "summary_line": "1 flag this week",
+    "summary_line": "3 flags this week",
     "back_label": "Dashboard",
     "back_url": "index.html",
-    "total_flags": 1
+    "total_flags": 3
   },
   "tiles": [
     {
@@ -19,16 +19,8 @@
         "Actual",
         "Min Late"
       ],
-      "rows": [
-        [
-          "2026-12-03",
-          "Kelly Sears",
-          "10:00 AM",
-          "10:33 AM",
-          "33"
-        ]
-      ],
-      "count": 1
+      "rows": [],
+      "count": 0
     },
     {
       "id": "long-shifts",
@@ -43,8 +35,27 @@
         "Weekly",
         "Triggered"
       ],
-      "rows": [],
-      "count": 0
+      "rows": [
+        [
+          "Nicole Scott",
+          "Fri Dec 11",
+          "8:47 AM",
+          "7:30 PM",
+          "10.72",
+          "215.30 (OT)",
+          "OT"
+        ],
+        [
+          "Nicole Scott",
+          "Fri Dec 11",
+          "8:47 AM",
+          "7:30 PM",
+          "10.72",
+          "215.30 (OT)",
+          "OT"
+        ]
+      ],
+      "count": 2
     },
     {
       "id": "short-shifts",
@@ -71,8 +82,16 @@
         "Total",
         "Overage"
       ],
-      "rows": [],
-      "count": 0
+      "rows": [
+        [
+          "Matt Van Valkenburgh",
+          "36.70",
+          "11.85",
+          "48.55",
+          "+8.55"
+        ]
+      ],
+      "count": 1
     },
     {
       "id": "unapproved-timecards",

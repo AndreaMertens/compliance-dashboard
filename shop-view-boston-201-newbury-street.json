@@ -2,10 +2,10 @@
   "meta": {
     "title": "Boston - 201 Newbury Street",
     "subtitle": "Manager view",
-    "summary_line": "6 flags this week",
+    "summary_line": "4 flags this week",
     "back_label": "Dashboard",
     "back_url": "index.html",
-    "total_flags": 6
+    "total_flags": 4
   },
   "tiles": [
     {
@@ -21,25 +21,25 @@
       ],
       "rows": [
         [
-          "2026-12-03",
-          "William Hatton",
-          "8:30 AM",
-          "8:50 AM",
+          "2026-12-14",
+          "William Gardner",
+          "9:30 AM",
+          "9:42 AM",
+          "12"
+        ],
+        [
+          "2026-12-18",
+          "Julie Dang",
+          "9:30 AM",
+          "9:50 AM",
           "20"
         ],
         [
-          "2026-12-03",
-          "William Gardner",
+          "2026-12-20",
+          "Anne Malloy",
           "8:30 AM",
-          "8:47 AM",
-          "17"
-        ],
-        [
-          "2026-12-03",
-          "Julie Dang",
-          "8:30 AM",
-          "8:44 AM",
-          "14"
+          "8:41 AM",
+          "11"
         ]
       ],
       "count": 3
@@ -57,36 +57,8 @@
         "Weekly",
         "Triggered"
       ],
-      "rows": [
-        [
-          "Anne Malloy",
-          "Wed Nov 25",
-          "6:44 AM",
-          "5:11 PM",
-          "10.45",
-          "92.14 (OT)",
-          "OT"
-        ],
-        [
-          "Anne Malloy",
-          "Tue Dec 8",
-          "6:09 AM",
-          "4:36 PM",
-          "10.45",
-          "92.14 (OT)",
-          "OT"
-        ],
-        [
-          "Julie Dang",
-          "Sat Dec 5",
-          "7:09 AM",
-          "5:10 PM",
-          "10.02",
-          "90.18 (OT)",
-          "OT"
-        ]
-      ],
-      "count": 3
+      "rows": [],
+      "count": 0
     },
     {
       "id": "short-shifts",
@@ -113,8 +85,16 @@
         "Total",
         "Overage"
       ],
-      "rows": [],
-      "count": 0
+      "rows": [
+        [
+          "Eric Garcia",
+          "34.18",
+          "7.50",
+          "41.68",
+          "+1.68"
+        ]
+      ],
+      "count": 1
     },
     {
       "id": "unapproved-timecards",
