@@ -2,10 +2,10 @@
   "meta": {
     "title": "Construction Remote",
     "subtitle": "Manager view",
-    "summary_line": "No issues this week",
+    "summary_line": "2 flags this week",
     "back_label": "Dashboard",
     "back_url": "index.html",
-    "total_flags": 0
+    "total_flags": 2
   },
   "tiles": [
     {
@@ -35,8 +35,27 @@
         "Weekly",
         "Triggered"
       ],
-      "rows": [],
-      "count": 0
+      "rows": [
+        [
+          "Dominic Kowalski",
+          "Mon Dec 21",
+          "4:09 AM",
+          "9:26 PM",
+          "17.28",
+          "29.23",
+          "Over 11"
+        ],
+        [
+          "Dominic Kowalski",
+          "Wed Dec 23",
+          "5:55 AM",
+          "5:52 PM",
+          "11.95",
+          "29.23",
+          "Over 11"
+        ]
+      ],
+      "count": 2
     },
     {
       "id": "short-shifts",

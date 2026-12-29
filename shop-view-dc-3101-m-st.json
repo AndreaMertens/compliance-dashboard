@@ -2,10 +2,10 @@
   "meta": {
     "title": "DC - 3101 M St",
     "subtitle": "Manager view",
-    "summary_line": "4 flags this week",
+    "summary_line": "5 flags this week",
     "back_label": "Dashboard",
     "back_url": "index.html",
-    "total_flags": 4
+    "total_flags": 5
   },
   "tiles": [
     {
@@ -19,23 +19,8 @@
         "Actual",
         "Min Late"
       ],
-      "rows": [
-        [
-          "2026-12-19",
-          "Nour-Eddine Seidnaly",
-          "10:00 AM",
-          "12:52 PM",
-          "172"
-        ],
-        [
-          "2026-12-20",
-          "Andrew Le",
-          "10:00 AM",
-          "10:17 AM",
-          "17"
-        ]
-      ],
-      "count": 2
+      "rows": [],
+      "count": 0
     },
     {
       "id": "long-shifts",
@@ -78,23 +63,8 @@
         "Total",
         "Overage"
       ],
-      "rows": [
-        [
-          "Micah Wheeler",
-          "38.89",
-          "4.00",
-          "42.89",
-          "+2.89"
-        ],
-        [
-          "Nour-Eddine Seidnaly",
-          "38.02",
-          "3.00",
-          "41.02",
-          "+1.02"
-        ]
-      ],
-      "count": 2
+      "rows": [],
+      "count": 0
     },
     {
       "id": "unapproved-timecards",
@@ -105,8 +75,34 @@
         "Date",
         "Hours"
       ],
-      "rows": [],
-      "count": 0
+      "rows": [
+        [
+          "Yotwarit Kornwoodtikun",
+          "Thu Dec 24",
+          "6.28"
+        ],
+        [
+          "Yotwarit Kornwoodtikun",
+          "Sat Dec 26",
+          "9.23"
+        ],
+        [
+          "Nour-Eddine Seidnaly",
+          "Sat Dec 26",
+          "8.27"
+        ],
+        [
+          "Nour-Eddine Seidnaly",
+          "Sun Dec 27",
+          "8.25"
+        ],
+        [
+          "Micah Wheeler",
+          "Sun Dec 27",
+          "8.43"
+        ]
+      ],
+      "count": 5
     }
   ]
 }

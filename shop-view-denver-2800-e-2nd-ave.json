@@ -2,10 +2,10 @@
   "meta": {
     "title": "Denver - 2800 E 2nd Ave",
     "subtitle": "Manager view",
-    "summary_line": "4 flags this week",
+    "summary_line": "3 flags this week",
     "back_label": "Dashboard",
     "back_url": "index.html",
-    "total_flags": 4
+    "total_flags": 3
   },
   "tiles": [
     {
@@ -21,18 +21,18 @@
       ],
       "rows": [
         [
-          "2026-12-14",
-          "Nasya Ramirez",
-          "11:00 AM",
-          "11:26 AM",
+          "2026-12-22",
+          "Peter Kitt",
+          "5:00 PM",
+          "5:26 PM",
           "26"
         ],
         [
-          "2026-12-20",
+          "2026-12-23",
           "D'Angelo Rivas",
-          "12:00 PM",
-          "4:00 PM",
-          "240"
+          "5:00 PM",
+          "5:59 PM",
+          "59"
         ]
       ],
       "count": 2
@@ -50,8 +50,18 @@
         "Weekly",
         "Triggered"
       ],
-      "rows": [],
-      "count": 0
+      "rows": [
+        [
+          "Antonio Castaneda Gonzalez",
+          "Sat Dec 26",
+          "4:38 PM",
+          "3:16 AM",
+          "10.63",
+          "102.41 (OT)",
+          "OT"
+        ]
+      ],
+      "count": 1
     },
     {
       "id": "short-shifts",
@@ -64,16 +74,8 @@
         "End",
         "Hours"
       ],
-      "rows": [
-        [
-          "Antonio Castaneda Gonzalez",
-          "Sat Dec 26",
-          "10:38 AM",
-          "10:39 AM",
-          "0.02"
-        ]
-      ],
-      "count": 1
+      "rows": [],
+      "count": 0
     },
     {
       "id": "over-40-vacation",
@@ -86,16 +88,8 @@
         "Total",
         "Overage"
       ],
-      "rows": [
-        [
-          "D'Angelo Rivas",
-          "28.44",
-          "15.00",
-          "43.44",
-          "+3.44"
-        ]
-      ],
-      "count": 1
+      "rows": [],
+      "count": 0
     },
     {
       "id": "unapproved-timecards",

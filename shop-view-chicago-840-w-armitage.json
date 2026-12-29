@@ -2,10 +2,10 @@
   "meta": {
     "title": "Chicago - 840 W Armitage",
     "subtitle": "Manager view",
-    "summary_line": "5 flags this week",
+    "summary_line": "6 flags this week",
     "back_label": "Dashboard",
     "back_url": "index.html",
-    "total_flags": 5
+    "total_flags": 6
   },
   "tiles": [
     {
@@ -19,8 +19,16 @@
         "Actual",
         "Min Late"
       ],
-      "rows": [],
-      "count": 0
+      "rows": [
+        [
+          "2026-12-23",
+          "Holden Tamblyn",
+          "3:00 PM",
+          "3:48 PM",
+          "48"
+        ]
+      ],
+      "count": 1
     },
     {
       "id": "long-shifts",
@@ -53,36 +61,36 @@
         [
           "Andrew Bell",
           "Wed Dec 16",
-          "11:00 PM",
-          "11:00 PM",
+          "5:00 AM",
+          "5:00 AM",
           "0.00"
         ],
         [
           "Christian Loar",
           "Mon Dec 21",
-          "4:00 PM",
-          "4:11 PM",
+          "10:00 PM",
+          "10:11 PM",
           "0.18"
         ],
         [
           "Jonathan Gunderlach",
           "Mon Dec 14",
-          "10:15 AM",
-          "10:35 AM",
+          "4:15 PM",
+          "4:35 PM",
           "0.33"
         ],
         [
           "Viktoriia Fedorchak",
           "Mon Dec 14",
-          "10:15 AM",
-          "10:35 AM",
+          "4:15 PM",
+          "4:35 PM",
           "0.33"
         ],
         [
           "Viktoriia Fedorchak",
           "Mon Dec 21",
-          "2:30 PM",
-          "2:50 PM",
+          "8:30 PM",
+          "8:50 PM",
           "0.33"
         ]
       ],

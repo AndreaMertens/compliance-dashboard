@@ -2,10 +2,10 @@
   "meta": {
     "title": "Scottsdale - Scottsdale Quarte",
     "subtitle": "Manager view",
-    "summary_line": "6 flags this week",
+    "summary_line": "10 flags this week",
     "back_label": "Dashboard",
     "back_url": "index.html",
-    "total_flags": 6
+    "total_flags": 10
   },
   "tiles": [
     {
@@ -19,8 +19,16 @@
         "Actual",
         "Min Late"
       ],
-      "rows": [],
-      "count": 0
+      "rows": [
+        [
+          "2026-12-22",
+          "Ryland Sanders",
+          "5:00 PM",
+          "5:52 PM",
+          "52"
+        ]
+      ],
+      "count": 1
     },
     {
       "id": "long-shifts",
@@ -39,59 +47,86 @@
         [
           "William Green",
           "Thu Dec 17",
-          "10:24 AM",
-          "1:19 AM",
+          "4:24 PM",
+          "7:19 AM",
           "14.92",
-          "97.56 (OT)",
+          "117.33 (OT)",
+          "OT \u00b7 Over 11"
+        ],
+        [
+          "William Green",
+          "Sat Dec 26",
+          "4:11 PM",
+          "3:51 AM",
+          "11.67",
+          "117.33 (OT)",
           "OT \u00b7 Over 11"
         ],
         [
           "Gloria Alexander",
           "Mon Dec 21",
-          "9:38 AM",
-          "9:01 PM",
+          "3:38 PM",
+          "3:01 AM",
           "11.38",
-          "81.83 (OT)",
+          "92.35 (OT)",
           "OT \u00b7 Over 11"
         ],
         [
           "Gloria Alexander",
+          "Mon Dec 28",
+          "3:36 PM",
+          "2:07 AM",
+          "10.52",
+          "92.35 (OT)",
+          "OT"
+        ],
+        [
+          "Gloria Alexander",
           "Mon Dec 14",
-          "9:30 AM",
-          "8:00 PM",
+          "3:30 PM",
+          "2:00 AM",
           "10.50",
-          "81.83 (OT)",
+          "92.35 (OT)",
           "OT"
         ],
         [
           "William Green",
           "Wed Dec 16",
-          "10:30 AM",
-          "9:00 PM",
+          "4:30 PM",
+          "3:00 AM",
           "10.50",
-          "97.56 (OT)",
+          "117.33 (OT)",
+          "OT"
+        ],
+        [
+          "Ryland Sanders",
+          "Sat Dec 26",
+          "4:54 PM",
+          "3:20 AM",
+          "10.43",
+          "91.63 (OT)",
           "OT"
         ],
         [
           "Gloria Alexander",
           "Tue Dec 15",
-          "9:38 AM",
-          "7:59 PM",
+          "3:38 PM",
+          "1:59 AM",
           "10.35",
-          "81.83 (OT)",
+          "92.35 (OT)",
           "OT"
         ],
         [
           "Gloria Alexander",
           "Sat Dec 12",
-          "9:44 AM",
-          "8:00 PM",
+          "3:44 PM",
+          "2:00 AM",
           "10.27",
-          "81.83 (OT)",
+          "92.35 (OT)",
           "OT"
         ]
       ],
-      "count": 6
+      "count": 9
     },
     {
       "id": "short-shifts",
